@@ -1,4 +1,4 @@
 - [[home]]
 - [[test]]
-- [[subdir/important]]
+- [important](https://github.com/Forest0923/memo/wiki/subdir/important.md)
 - [[important]]
