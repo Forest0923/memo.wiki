@@ -1,3 +1,4 @@
 - [[home]]
 - [[test]]
+- [[subdir/important]]
 - [[important]]
