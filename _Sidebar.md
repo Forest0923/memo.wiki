@@ -1,4 +1,3 @@
 - [[home]]
 - [[test]]
-- [important](https://github.com/Forest0923/memo/wiki/subdir/important)
 - [[important]]
