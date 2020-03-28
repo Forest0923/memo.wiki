@@ -1,7 +1,7 @@
 ## Installation
 
 ```
-$ sudo apt install nkf
+sudo apt install nkf
 ```
 
 ## Usage

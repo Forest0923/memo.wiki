@@ -1,7 +1,7 @@
 ## Installation
 
 ```
-$ sudo apt install ffmpeg
+sudo apt install ffmpeg
 ```
 
 ## Usage
