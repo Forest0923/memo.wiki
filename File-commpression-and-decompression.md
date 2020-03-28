@@ -1,7 +1,3 @@
----
-title: File compression and decompression
-date: 2020-02-24
----
 ## Usage
 
 | Extension | Compression | Decompression |
