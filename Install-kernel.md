@@ -1,3 +1,7 @@
+## System
+- OS: Ubuntu 18.04 (64bit)
+- Current kernel: 5.3.0-42-generic
+
 ## Compile
 - Change directory to `/usr/src`.
 - Get kernel source code with the following command (ver.5.4.1).
@@ -13,7 +17,13 @@ tar -xvf linux-5.4.1.tar.gz
 ```
 
 - Change directory to `linux-5.4.1`.
-- Make .config with the following command. It also needs flex and bison.
+- Before compiling you have to install some packages via apt. Run the following command.
+
+```
+sudo apt install flex bison libssl-dev libelf-dev
+```
+
+- Make .config with the following command.
 
 ```
 make olddefconfig
@@ -25,15 +35,12 @@ make olddefconfig
 make -j 4
 ```
 
-- If you get error about `openssl/opensslv.h`,  run `apt install libssl-dev`.
-
 ## Install
 - Install modules and kernel image with the following command.
 
 ```
 make modules_install && make install
 ```
-
 
 ## Boot
 - Setting bootloader (grub).
