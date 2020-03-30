@@ -13,7 +13,7 @@ tar -xvf linux-5.4.1.tar.gz
 ```
 
 - Change directory to `linux-5.4.1`.
-- Make .config with the following command.
+- Make .config with the following command. It also needs flex and bison.
 
 ```
 make olddefconfig
@@ -24,6 +24,8 @@ make olddefconfig
 ```
 make -j 4
 ```
+
+- If you get error about `openssl/opensslv.h`,  run `apt install libssl-dev`.
 
 ## Install
 - Install modules and kernel image with the following command.
