@@ -9,6 +9,7 @@ Welcome to the memo wiki!
 ## Linux
 - [[Install-kernel]]
 - [[Remove-kernel]]
+- [Linux insides](https://0xax.gitbooks.io/linux-insides/content/)
 
 ## LaTeX
 - [[Cheatsheet]]
