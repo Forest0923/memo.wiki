@@ -50,4 +50,11 @@ grub-mkconfig
 ```
 
 - Reboot.
+
+## Change kernel version
 - You can choose kernel by selecting `Advanced options for Ubuntu`.
+- You can also change default kernel by editing `/etc/default/grub`.
+
+```
+GRUB_DEFAULT="Advanced options for Ubuntu>Ubuntu, with Linux x.x.x"
+```
