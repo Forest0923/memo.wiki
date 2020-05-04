@@ -29,7 +29,7 @@ Welcome to the memo wiki!
 - [[Source-code]]
 
 ## Ubuntu
-- [[Initial-settings-ubuntu-18.04)]]
+- [[Initial-settings-ubuntu-18.04]]
 - [[Recovery-mode]]
 
 ## Functional programming
