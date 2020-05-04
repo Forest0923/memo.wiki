@@ -29,7 +29,7 @@ Welcome to the memo wiki!
 - [[Source-code]]
 
 ## Ubuntu
-- [Initial settings (Ubuntu18.04)](settings-ubuntu18.md)
+- [[Initial-settings-ubuntu-18.04)]]
 - [[Recovery-mode]]
 
 ## Functional programming
@@ -42,5 +42,5 @@ Welcome to the memo wiki!
 - [[HariboteOS-with-ubuntu]]
 
 ## Git
-- [ssh]
-- [commands]
+- [[Github-ssh]]
+
