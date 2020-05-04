@@ -1,6 +1,14 @@
 ## Systems
 - Ubuntu 18.04 LTS (minimal install)
 
+## Settings for Ubuntu 18.04 on VirtualBox
+
+```
+wget https://github.com/Forest0923/memo/wiki/virtualbox-ubuntu18.sh
+chmod 755 virtualbox-ubuntu18.sh
+sudo ./virtualbox-ubuntu18.sh
+```
+
 ## Initial settings
 
 ### Update and upgrade

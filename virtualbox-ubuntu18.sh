@@ -15,9 +15,13 @@ apt -y install google-chrome-stable
 apt -y install gufw
 ufw enable
 ufw default DENY
+apt -y autoremove
 # Shutdown
 sed -i 's/#DefaultTimeoutStopSec=90s/#DefaultTimeoutStopSec=90s\nDefaultTimeoutStopSec=10s/' /etc/systemd/system.conf
 # Resolution
+if [ ! -d $HOME/.config/autostart ]; then
+    mkdir $HOME/.config/autostart
+fi
 xrandr --output Virtual1 --mode 1440x900
 cat <<EOF > xrandr.desktop
 [Desktop Entry]
