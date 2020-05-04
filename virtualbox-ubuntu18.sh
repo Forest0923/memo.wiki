@@ -34,5 +34,6 @@ sed -i 's/# set bell-style none/set bell-style none/' /etc/inputrc
 # Customize dock
 gsettings set org.gnome.shell favorite-apps "['firefox.desktop', 'org.gnome.Terminal.desktop', 'org.gnome.Nautilus.desktop']"
 gsettings set org.gnome.shell.extensions.dash-to-dock dash-max-icon-size 36
-
+# Rename directories in $HOME
+env LANGUAGE=C LC_MESSAGES=C xdg-user-dirs-gtk-update
 
