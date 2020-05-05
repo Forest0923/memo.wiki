@@ -12,6 +12,7 @@ apt -y install git
 apt -y install tmux
 apt -y install build-essential
 apt -y install google-chrome-stable
+# Firewall
 apt -y install gufw
 ufw enable
 ufw default DENY
@@ -19,11 +20,11 @@ apt -y autoremove
 # Shutdown
 sed -i 's/#DefaultTimeoutStopSec=90s/#DefaultTimeoutStopSec=90s\nDefaultTimeoutStopSec=10s/' /etc/systemd/system.conf
 # Resolution
-if [ ! -d $HOME/.config/autostart ]; then
-    mkdir $HOME/.config/autostart
+if [ ! -d /home/$SUDO_USER/.config/autostart ]; then
+    mkdir /home/$SUDO_USER/.config/autostart
 fi
 xrandr --output Virtual1 --mode 1440x900
-cat <<EOF > xrandr.desktop
+cat <<EOF > /home/$SUDO_USER/.config/autostart/xrandr.desktop
 [Desktop Entry]
 Type=Application
 Exec=xrandr --output Virtual1 --mode 1440x900
@@ -37,7 +38,7 @@ EOF
 sed -i 's/# set bell-style none/set bell-style none/' /etc/inputrc
 # Customize dock
 gsettings set org.gnome.shell favorite-apps "['firefox.desktop', 'org.gnome.Terminal.desktop', 'org.gnome.Nautilus.desktop']"
-gsettings set org.gnome.shell.extensions.dash-to-dock dash-max-icon-size 36
+gsettings set org.gnome.shell.extensions.dash-to-dock dash-max-icon-size 32
 # Rename directories in $HOME
 env LANGUAGE=C LC_MESSAGES=C xdg-user-dirs-gtk-update
 

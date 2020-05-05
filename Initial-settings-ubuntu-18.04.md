@@ -1,12 +1,13 @@
 ## Systems
 - Ubuntu 18.04 LTS (minimal install)
+- Ubuntu 20.04 LTS (minimal install)
 
 ## Settings for Ubuntu 18.04 on VirtualBox
 
 ```
-wget https://github.com/Forest0923/memo/wiki/virtualbox-ubuntu18.sh
-chmod 755 virtualbox-ubuntu18.sh
-sudo ./virtualbox-ubuntu18.sh
+wget https://github.com/Forest0923/memo/wiki/settings_ubuntu_18_20.sh
+chmod 755 settings_ubuntu_18_20.sh
+sudo ./settings_ubuntu_18_20.sh
 ```
 
 ## Initial settings
