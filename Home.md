@@ -11,6 +11,7 @@ Welcome to the memo wiki!
 - [[Remove-kernel]]
 
 > [Linux insides (https://0xax.gitbooks.io/linux-insides/content/)](https://0xax.gitbooks.io/linux-insides/content/)
+>
 > [低レイヤを知りたい人のためのCコンパイラ作成入門 (https://www.sigbus.info/compilerbook)](https://www.sigbus.info/compilerbook)
 ## LaTeX
 - [[Cheatsheet]]
