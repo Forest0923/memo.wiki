@@ -50,7 +50,7 @@ pacstrap /mnt base linux linux-firmware vim
 - Generate fstab file:
 
 ```
-genfstab -U /mnt >> /mnt/etc/
+genfstab -U /mnt >> /mnt/etc/fstab
 ```
 
 - chroot:
