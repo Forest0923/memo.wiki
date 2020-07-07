@@ -171,10 +171,10 @@ sudo pacman -S pulseaudio
 sudo pacman -S firefox
 ```
 
-- Mozc:
+- Mozc, font:
 
 ```
-sudo pacman -S fcitx-mozc
+sudo pacman -S fcitx-mozc otf-ipaexfont
 ```
 
 - Activate display manager:
@@ -206,6 +206,13 @@ git clone https://aur.archlinux.org/yay.git
 cd yay
 makepkg -si
 ```
+
+- Discord
+
+```
+yay -S discord
+```
+
 
 ## Reference
 
