@@ -1,0 +1,212 @@
+## System
+- VirtualBox
+- UEFI
+
+## Commands
+- Change keymap:
+
+```
+loadkeys jp106
+```
+
+- Optimize mirror list:
+
+```
+pacman -Sy reflector
+reflector -c Japan --sort rate --save /etc/pacman.d/mirrorlist
+pacman -Syy
+```
+
+- Disk partitioning:
+
+```
+gdisk /dev/sda
+```
+
+- Format partitions:
+
+```
+mkfs.fat -F32 /dev/sda1
+mkfs.btrfs /dev/sda2
+```
+
+- Mount partitions (create subvolume):
+
+```
+mount /dev/sda2 /mnt
+btrfs su cr /mnt/@
+umount /mnt
+mount -o compress=lzo,subvol=@ /dev/sda2 /mnt
+mkdir -p /mnt/boot/efi
+mount /dev/sda1 /mnt/boot/efi
+```
+
+- Install base package:
+
+```
+pacstrap /mnt base linux linux-firmware vim
+```
+
+- Generate fstab file:
+
+```
+genfstab -U /mnt >> /mnt/etc/
+```
+
+- chroot:
+
+```
+arch-chroot /mnt
+```
+
+- Localization:
+
+```
+timedatectl list-timezones | grep Tokyo
+ln -sf /usr/share/zoneinfo/Asia/Tokyo /etc/localtime
+hwclock --systohc
+vim /etc/locale.gen     # uncomment en_US.UTF-8
+locale-gen
+echo LANG=en_US.UTF-8 >> /etc/locale.conf
+echo KEYMAP=jp106 >> /etc/vconsole.conf
+```
+
+- Set hostname and hosts:
+
+```
+vim /etc/hostname       # e.g.) arch
+vim /etc/hosts
+BOF
+127.0.0.1   localhost
+::1         localhost
+127.0.1.1   arch.localdomain    arch
+EOF
+```
+
+- Set root password:
+
+```
+passwd
+```
+
+- Install bootloader, network tools, and etc:
+
+```
+pacman -S grub efibootmgr networkmanager network-manager-applet wireless_tools wpa_supplicant dialog os-prober mtools dosfstools base-devel linux-headers reflector cron git xdg-utils xdg-user-dirs
+```
+
+- Grub install and make config:
+
+```
+grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=GRUB
+grub-mkconfig -o /boot/grub/grub.cfg
+```
+
+- Activate network:
+
+```
+systemctl enable NetworkManager
+```
+
+- Add user:
+
+```
+useradd -mG wheel mori
+passwd mori
+```
+
+- Give the user priviledge:
+
+```
+EDITOR=vim visudo       # uncomment %wheel all=(all) all
+```
+
+- Reboot
+
+```
+exit
+umount -a
+reboot
+```
+
+- Check network:
+
+```
+ip a
+```
+
+- Graphic card:
+
+```
+sudo pacman -S xf86-video-vmware    # xf86-video-intel
+```
+
+- Display server and manager:
+
+```
+sudo pacman -S xorg lightdm lightdm-gtk-greeter
+```
+
+- Desktop environment:
+
+```
+sudo pacman -S xfce4 xfce4-goodies
+```
+
+- Display theme and icon theme:
+
+```
+sudo pacman -S materia-gtk-theme papirus-icon-theme breeze
+```
+
+- Audio:
+
+```
+sudo pacman -S pulseaudio
+```
+
+- Browser:
+
+```
+sudo pacman firefox
+```
+
+- Mozc:
+
+```
+sudo pacman -S fcitx-mozc
+```
+
+- Activate display manager:
+
+```
+systemctl enable lightdm
+```
+
+- Reboot:
+
+```
+reboot
+```
+
+## Applications
+
+- Timeshift
+
+```
+git clone https://aur.archlinux.org/timeshift.git
+cd timeshift
+makepkg -si PKGBUILD
+```
+
+- Yay
+
+```
+git clone https://aur.archlinux.org/yay.git
+cd yay
+makepkg -si
+```
+
+## Reference
+
+> [How to install Arch Linux with BTRFS on UEFI - YouTube](https://www.youtube.com/watch?v=aAAUU3t55YQ)

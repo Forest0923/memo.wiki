@@ -10,6 +10,7 @@ Welcome to the memo wiki!
 - [[Install-kernel]]
 - [[Remove-kernel]]
 - [[Firmware-update]]
+- [[Arch-Linux]]
 
 > [Linux insides (https://0xax.gitbooks.io/linux-insides/content/)](https://0xax.gitbooks.io/linux-insides/content/)
 >
