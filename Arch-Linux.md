@@ -168,7 +168,7 @@ sudo pacman -S pulseaudio
 - Browser:
 
 ```
-sudo pacman firefox
+sudo pacman -S firefox
 ```
 
 - Mozc:
