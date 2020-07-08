@@ -174,7 +174,7 @@ sudo pacman -S firefox
 - Mozc, font:
 
 ```
-sudo pacman -S fcitx-mozc otf-ipaexfont
+sudo pacman -S fcitx-mozc fcitx-im fcitx-configtool otf-ipaexfont ttf-ms-fonts
 ```
 
 - Activate display manager:
@@ -211,6 +211,20 @@ makepkg -si
 
 ```
 yay -S discord
+```
+
+- Brave browser (nightly)
+
+```
+yay -s brave-nightly-bin
+```
+
+## Appearance
+
+- Wallpaper
+
+```
+sudo pacman -S archlinux-wallpaper
 ```
 
 
