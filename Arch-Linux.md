@@ -201,6 +201,12 @@ cd yay
 makepkg -si
 ```
 
+- VSCode
+
+```
+yay -S visual-studio-code-bin
+```
+
 - Discord
 
 ```
