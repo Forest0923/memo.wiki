@@ -153,12 +153,6 @@ sudo pacman -S xorg lightdm lightdm-gtk-greeter
 sudo pacman -S xfce4 xfce4-goodies
 ```
 
-- Display theme and icon theme:
-
-```
-sudo pacman -S materia-gtk-theme papirus-icon-theme breeze
-```
-
 - Audio:
 
 ```
@@ -171,10 +165,10 @@ sudo pacman -S pulseaudio
 sudo pacman -S firefox
 ```
 
-- Mozc, font:
+- Mozc:
 
 ```
-sudo pacman -S fcitx-mozc fcitx-im fcitx-configtool otf-ipaexfont ttf-ms-fonts
+sudo pacman -S fcitx-mozc fcitx-im fcitx-configtool
 ```
 
 - Activate display manager:
@@ -216,10 +210,23 @@ yay -S discord
 - Brave browser (nightly)
 
 ```
-yay -s brave-nightly-bin
+yay -S brave-nightly-bin
 ```
 
 ## Appearance
+
+- Display theme, icon theme:
+
+```
+yay -S matcha-gtk-theme
+sudo pacman -S papirus-icon-theme breeze
+```
+
+- Fonts:
+
+```
+sudo pacman -S otf-ipaexfont ttf-ms-fonts
+```
 
 - Wallpaper
 
