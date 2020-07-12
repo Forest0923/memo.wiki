@@ -10,11 +10,14 @@ Welcome to the memo wiki!
 - [[Install-kernel]]
 - [[Remove-kernel]]
 - [[Firmware-update]]
-- [[Arch-Linux]]
 
 > [Linux insides (https://0xax.gitbooks.io/linux-insides/content/)](https://0xax.gitbooks.io/linux-insides/content/)
 >
 > [低レイヤを知りたい人のためのCコンパイラ作成入門 (https://www.sigbus.info/compilerbook)](https://www.sigbus.info/compilerbook)
+
+## Arch Linux
+- [[Arch-Linux]]
+- [[Power-management-TLP]]
 
 ## LaTeX
 - [[Cheatsheet]]
