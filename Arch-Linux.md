@@ -1,6 +1,7 @@
 ## System
-- VirtualBox
-- UEFI
+- CPU: Intel
+- GPU: Intel
+- UEFI Boot
 
 ## Commands
 - Change keymap:
@@ -9,12 +10,18 @@
 loadkeys jp106
 ```
 
+- Timedatectl:
+
+```
+timedatectl set-ntp true
+```
+
 - Optimize mirror list:
 
 ```
-pacman -Sy reflector
-reflector -c Japan --sort rate --save /etc/pacman.d/mirrorlist
 pacman -Syy
+pacman -S reflector
+reflector -c Japan --sort rate --save /etc/pacman.d/mirrorlist
 ```
 
 - Disk partitioning:
@@ -138,19 +145,36 @@ ip a
 - Graphic card:
 
 ```
-sudo pacman -S xf86-video-vmware    # xf86-video-intel
+# Intel
+sudo pacman -S xf86-video-intel
+# nvidia
+sudo pacman -S nvidia nvidia-utils
 ```
 
-- Display server and manager:
+- Display server:
 
 ```
-sudo pacman -S xorg lightdm lightdm-gtk-greeter
+sudo pacman -S xorg
+```
+
+- Display manager:
+
+```
+# lightdm
+sudo pacman -S lightdm lightdm-gtk-greeter
+# gdm
+sudo pacman -S gdm
 ```
 
 - Desktop environment:
 
 ```
+# xfce
 sudo pacman -S xfce4 xfce4-goodies
+# gnome
+sudo pacman -S gnome gnome-tweaks
+# budgie
+sudo pacman -S budgie-desktop gnome 
 ```
 
 - Audio:
@@ -174,7 +198,10 @@ sudo pacman -S fcitx-mozc fcitx-im fcitx-configtool
 - Activate display manager:
 
 ```
+# lightdm
 systemctl enable lightdm
+# gdm
+systemctl enable gdm
 ```
 
 - Reboot:
@@ -185,20 +212,23 @@ reboot
 
 ## Applications
 
-- Timeshift
-
-```
-git clone https://aur.archlinux.org/timeshift.git
-cd timeshift
-makepkg -si PKGBUILD
-```
-
 - Yay
 
 ```
 git clone https://aur.archlinux.org/yay.git
 cd yay
 makepkg -si
+```
+
+- Timeshift
+
+```
+# yay
+yay -S timeshift
+# git
+git clone https://aur.archlinux.org/timeshift.git
+cd timeshift
+makepkg -si PKGBUILD
 ```
 
 - VSCode
@@ -219,6 +249,12 @@ yay -S discord
 yay -S brave-nightly-bin
 ```
 
+- LibreOffice
+
+```
+sudo pacman -S libreoffice
+```
+
 ## Appearance
 
 - Display theme, icon theme:
@@ -231,7 +267,8 @@ sudo pacman -S papirus-icon-theme breeze
 - Fonts:
 
 ```
-sudo pacman -S otf-ipaexfont ttf-ms-fonts
+sudo pacman -S otf-ipaexfont
+yay -S ttf-ms-fonts
 ```
 
 - Wallpaper
