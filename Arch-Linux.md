@@ -1,6 +1,5 @@
 ## System
 - CPU: Intel
-- GPU: Intel
 - UEFI Boot
 
 ## Commands
@@ -223,12 +222,7 @@ makepkg -si
 - Timeshift
 
 ```
-# yay
 yay -S timeshift
-# git
-git clone https://aur.archlinux.org/timeshift.git
-cd timeshift
-makepkg -si PKGBUILD
 ```
 
 - VSCode
@@ -277,6 +271,11 @@ yay -S ttf-ms-fonts
 sudo pacman -S archlinux-wallpaper
 ```
 
+- Terminal:
+
+```
+yay -S gnome-terminal-transparency
+```
 
 ## Reference
 
