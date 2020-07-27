@@ -20,6 +20,7 @@ Welcome to the memo wiki!
 - [[Power-management-TLP]]
 
 ## LaTeX
+- [[Texlive]]
 - [[Cheatsheet]]
 - [[Cheatsheet2]]
 - [[Add-style]]
