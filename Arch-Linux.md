@@ -26,25 +26,25 @@ reflector -c Japan --sort rate --save /etc/pacman.d/mirrorlist
 - Disk partitioning:
 
 ```
-gdisk /dev/sda
+gdisk /dev/vda
 ```
 
 - Format partitions:
 
 ```
-mkfs.fat -F32 /dev/sda1
-mkfs.btrfs /dev/sda2
+mkfs.fat -F32 /dev/vda1
+mkfs.btrfs /dev/vda2
 ```
 
 - Mount partitions (create subvolume):
 
 ```
-mount /dev/sda2 /mnt
+mount /dev/vda2 /mnt
 btrfs su cr /mnt/@
 umount /mnt
-mount -o compress=lzo,subvol=@ /dev/sda2 /mnt
+mount -o compress=lzo,subvol=@ /dev/vda2 /mnt
 mkdir -p /mnt/boot/efi
-mount /dev/sda1 /mnt/boot/efi
+mount /dev/vda1 /mnt/boot/efi
 ```
 
 - Install base package:
@@ -71,7 +71,15 @@ arch-chroot /mnt
 timedatectl list-timezones | grep Tokyo
 ln -sf /usr/share/zoneinfo/Asia/Tokyo /etc/localtime
 hwclock --systohc
-vim /etc/locale.gen     # uncomment en_US.UTF-8
+vim /etc/locale.gen
+```
+
+```udiff
+- # en_US.UTF-8
++ en_US.UTF-8
+```
+
+```
 locale-gen
 echo LANG=en_US.UTF-8 >> /etc/locale.conf
 echo KEYMAP=jp106 >> /etc/vconsole.conf
@@ -80,13 +88,21 @@ echo KEYMAP=jp106 >> /etc/vconsole.conf
 - Set hostname and hosts:
 
 ```
-vim /etc/hostname       # e.g.) arch
+vim /etc/hostname
+```
+
+```udiff
++ arch
+```
+
+```
 vim /etc/hosts
-BOF
-127.0.0.1   localhost
-::1         localhost
-127.0.1.1   arch.localdomain    arch
-EOF
+```
+
+```udiff
++ 127.0.0.1   localhost
++ ::1         localhost
++ 127.0.1.1   arch.localdomain    arch
 ```
 
 - Set root password:
@@ -98,7 +114,9 @@ passwd
 - Install bootloader, network tools, and etc:
 
 ```
-pacman -S grub efibootmgr networkmanager network-manager-applet wireless_tools wpa_supplicant dialog os-prober mtools dosfstools base-devel linux-headers reflector cron git xdg-utils xdg-user-dirs
+pacman -S grub efibootmgr networkmanager network-manager-applet wireless_tools \
+wpa_supplicant dialog os-prober mtools dosfstools base-devel linux-headers \
+reflector cron git xdg-utils xdg-user-dirs
 ```
 
 - Grub install and make config:
@@ -124,7 +142,11 @@ passwd mori
 - Give the user priviledge:
 
 ```
-EDITOR=vim visudo       # uncomment %wheel all=(all) all
+EDITOR=vim visudo
+```
+
+```udiff
+# %wheel all=(all) all
 ```
 
 - Reboot
@@ -275,6 +297,7 @@ sudo pacman -S archlinux-wallpaper
 
 ```
 yay -S gnome-terminal-transparency
+sudo pacman -S alacritty
 ```
 
 ## Reference
