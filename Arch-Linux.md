@@ -146,7 +146,8 @@ EDITOR=vim visudo
 ```
 
 ```udiff
-# %wheel all=(all) all
+- # %wheel all=(all) all
++ %wheel all=(all) all
 ```
 
 - Reboot
