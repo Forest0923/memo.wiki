@@ -16,8 +16,10 @@ Welcome to the memo wiki!
 > [低レイヤを知りたい人のためのCコンパイラ作成入門 (https://www.sigbus.info/compilerbook)](https://www.sigbus.info/compilerbook)
 
 ## Arch Linux
-- [[Arch-Linux]]
+- [Install](Arch-Linux)
+- [Applications](Arch-Linux-applications)
 - [[Power-management-TLP]]
+- [[Dual-booting]]
 
 ## LaTeX
 - [[Texlive]]
