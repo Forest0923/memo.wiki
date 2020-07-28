@@ -140,7 +140,9 @@ passwd
 - Install bootloader, network tools, and etc:
 
 ```
-pacman -S grub efibootmgr networkmanager network-manager-applet wireless_tools wpa_supplicant dialog os-prober mtools dosfstools base-devel linux-headers reflector git bluez bluez-utils pulseaudio-bluetooth ntfs-3g
+pacman -S grub efibootmgr networkmanager network-manager-applet wireless_tools \
+wpa_supplicant dialog os-prober mtools dosfstools base-devel linux-headers \
+reflector git bluez bluez-utils pulseaudio-bluetooth ntfs-3g
 ```
 
 - Grub install and make config:
@@ -220,8 +222,9 @@ vim /.config/sxhkd/sxhkdrc
 ```
 
 ```udiff
-- 
-+ alacritty
+super + Return
+-     urxvt
++     alacritty
 ```
 
 - xinitrc:
@@ -232,7 +235,11 @@ vim .xinitrc
 ```
 
 ```udiff
-- 
+- twm &
+- xclock -geometry 50x50-1+1 &
+- xterm -geometry 80x50+494+51 &
+- xterm -geometry 80x20+494+0 &
+- exec xterm -geometry 80x66+0+0 -name login
 + setxkbmap jp &
 + picom -f &
 + exec bspwm
@@ -271,7 +278,7 @@ setkbmap ch &
 picom -f &
 ```
 
-- Restart window manager:
+- Restart window manager after leave bspwm (super + alt + q):
 
 ```
 startx
@@ -292,6 +299,10 @@ picom -f &
 
 - Nitrogen
     - Preferences > Add > Pictures > OK > Apply
+
+```
+vim .xinitrc
+```
 
 ```udiff
 setkbmap ch &
