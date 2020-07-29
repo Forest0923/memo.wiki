@@ -115,6 +115,14 @@ sudo pacman -S virtualbox virtualbox-host-modules-arch
 reboot
 ```
 
+## Password manager
+
+- Bitwarden
+
+```
+yay -S bitwarden-bin
+```
+
 ## Message app
 
 - Discord
