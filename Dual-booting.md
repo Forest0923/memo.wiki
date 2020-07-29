@@ -35,10 +35,20 @@ reflector -c Japan --sort rate --save /etc/pacman.d/mirrorlist
 fdisk -l
 ```
 
+- In my case:
+    - sda: HDD 1TB
+    - sdb: SSD 256GB (Windows)
+        - sdb1: EFI
+        - sdb2: Microsoft reserved
+        - sdb3: C drive
+        - sdb4: recovery
+    - sdc: SSD 512GB (for Linux)
+    - sdd: Boot USB
+
 - Disk partitioning:
 
 ```
-fdisk /dev/sdb
+fdisk /dev/sdc
 ```
 
 ```
@@ -47,7 +57,6 @@ n
 (Enter)
 (Enter)
 (Enter)
-Y
 w
 ```
 
