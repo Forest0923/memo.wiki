@@ -78,7 +78,8 @@ yay -S brave-nightly-bin
 - KVM
 
 ```
-sudo pacman -S virt-manager qemu qemu-arch-extra ovmf vde2 ebtables dnsmasq bridge-utils openbsd-netcat
+sudo pacman -S virt-manager qemu qemu-arch-extra ovmf vde2 \
+               ebtables dnsmasq bridge-utils openbsd-netcat
 sudo systemctl enable libvirtd.service
 sudo systemctl start libvirtd.service
 sudo vim br10.xml
