@@ -123,7 +123,7 @@ reboot
 yay -S bitwarden-bin
 ```
 
-## Message app
+## Messaging apps
 
 - Discord
 
@@ -157,4 +157,5 @@ sudo pacman -S papirus-icon-theme breeze
 ```
 sudo pacman -S otf-ipaexfont
 yay -S ttf-ms-fonts
+yay -S ttf-windows
 ```
