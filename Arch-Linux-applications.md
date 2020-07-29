@@ -123,6 +123,28 @@ reboot
 yay -S bitwarden-bin
 ```
 
+## Anti virus
+
+- clamav
+
+```
+sudo pacman -S clamav clamtk
+sudo freshclam
+sudo systemctl start clamav-freshclam.service
+sudo systemctl enable clamav-freshclam.service
+sudo systemctl start clamav-daemon.service
+sudo systemctl enable clamav-daemon.service
+```
+
+## Firewall
+
+```
+sudo pacman -S gufw
+sudo systemctl start ufw
+sudo systemctl enable ufw
+sudo ufw enable
+```
+
 ## Messaging apps
 
 - Discord
@@ -144,6 +166,8 @@ yay -S slack-desktop
 ```
 sudo pacman -S libreoffice
 ```
+
+## rclone-browser
 
 ## Display theme, icon theme
 
