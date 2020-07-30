@@ -1,11 +1,5 @@
 Welcome to the memo wiki!
 
-## Command usage
-- [[File-compression-and-decompression]]
-- [[File-encoding]]
-- [[ffmpeg]]
-- [[platformio]]
-
 ## Linux
 - [[Install-kernel]]
 - [[Remove-kernel]]
@@ -15,11 +9,31 @@ Welcome to the memo wiki!
 >
 > [低レイヤを知りたい人のためのCコンパイラ作成入門 (https://www.sigbus.info/compilerbook)](https://www.sigbus.info/compilerbook)
 
-## Arch Linux
+### Commands
+- [[File-compression-and-decompression]]
+- [[File-encoding]]
+- [[ffmpeg]]
+- [[platformio]]
+
+### Arch Linux
 - [Install](Arch-Linux)
 - [Applications](Arch-Linux-applications)
-- [[Power-management-TLP]]
+- [[Power-management]]
 - [[Dual-booting]]
+
+### Ubuntu
+- [Initial-settings-ubuntu](Initial-settings-ubuntu)
+- [Applications](Ubuntu-applications)
+- [[Recovery-mode]]
+
+## Git
+- [[Github-ssh]]
+
+## Rust
+- [[Install-Rust]]
+- [[List-in-Rust]]
+
+> [Rust playground (https://play.rust-lang.org/)](https://play.rust-lang.org/)
 
 ## LaTeX
 - [[Texlive]]
@@ -28,19 +42,9 @@ Welcome to the memo wiki!
 - [[Add-style]]
 - [[minted]]
 
-## Rust
-- [[Install-Rust]]
-- [[List-in-Rust]]
-
-> [Rust playground (https://play.rust-lang.org/)](https://play.rust-lang.org/)
-
 ## Web tools
 - [[MathJax]]
 - [[Source-code]]
-
-## Ubuntu
-- [[Initial-settings-ubuntu-18.04]]
-- [[Recovery-mode]]
 
 ## Functional programming
 - [[Curry]]
@@ -50,7 +54,4 @@ Welcome to the memo wiki!
 
 ## HariboteOS
 - [[HariboteOS-with-ubuntu]]
-
-## Git
-- [[Github-ssh]]
 
