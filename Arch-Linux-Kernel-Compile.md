@@ -35,9 +35,16 @@ mori@arch linux % tree -C -L 2
 ├── PKGBUILD
 ├── sphinx-workaround.patch
 └── src
-    ├── archlinux-linux
+    ├── archlinux-linux <- Kernel source code here
     ├── config -> /home/mori/kernelbuild/linux/config
     └── sphinx-workaround.patch -> /home/mori/kernelbuild/linux/sphinx-workaround.patch
+```
+
+- After editing source code, compile and install custom kernel:
+
+```
+mori@arch linux % makepkg -s
+mori@arch linux % sudo pacman -U packages
 ```
 
 > - keyservers
