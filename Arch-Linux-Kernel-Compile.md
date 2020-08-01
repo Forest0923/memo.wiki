@@ -1,10 +1,10 @@
 ## Log
 ```
-mori@arch ~ % cd build
-mori@arch build %
-mori@arch build % asp update linux
-mori@arch build % asp export linux
-mori@arch build % cd linux
+mori@arch ~ % cd kernelbuild
+mori@arch kernelbuild %
+mori@arch kernelbuild % asp update linux
+mori@arch kernelbuild % asp export linux
+mori@arch kernelbuild % cd linux
 mori@arch linux % vim PKGBUILD
 ```
 
@@ -44,7 +44,9 @@ mori@arch linux % tree -C -L 2
 
 ```
 mori@arch linux % makepkg -s
-mori@arch linux % sudo pacman -U packages
+mori@arch linux % sudo pacman -U linux-custom-[version].arch1-1-x86_64.pkg.tar.zst linux-custom-headers-[version].arch1-1-x86_64.pkg.tar.zst
+mori@arch linux % su
+root@arch linux # grub-mkconfig > /boot/grub/grub.cfg
 ```
 
 > - keyservers
