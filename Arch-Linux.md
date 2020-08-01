@@ -170,7 +170,7 @@ ip a
 # Intel
 sudo pacman -S xf86-video-intel
 # nvidia
-sudo pacman -S nvidia nvidia-utils
+sudo pacman -S nvidia nvidia-utils nvidia-dkms
 ```
 
 - Display server:
