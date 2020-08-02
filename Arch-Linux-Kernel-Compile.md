@@ -43,6 +43,9 @@ mori@arch linux % tree -C -L 2
 - After editing source code, compile and install custom kernel:
 
 ```
+mori@arch linux % cd ..
+mori@arch kernelbuild % asp update
+mori@arch kernelbuild % cd linux
 mori@arch linux % makepkg -s
 mori@arch linux % sudo pacman -U linux-custom-[version].arch1-1-x86_64.pkg.tar.zst linux-custom-headers-[version].arch1-1-x86_64.pkg.tar.zst
 mori@arch linux % su
