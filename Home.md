@@ -8,6 +8,8 @@ Welcome to the memo wiki!
 > [Linux insides (https://0xax.gitbooks.io/linux-insides/content/)](https://0xax.gitbooks.io/linux-insides/content/)
 >
 > [低レイヤを知りたい人のためのCコンパイラ作成入門 (https://www.sigbus.info/compilerbook)](https://www.sigbus.info/compilerbook)
+>
+> [SYSTEMD のユニットファイルの作成および変更](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/system_administrators_guide/sect-managing_services_with_systemd-unit_files)
 
 ### Commands
 - [[File-compression-and-decompression]]
