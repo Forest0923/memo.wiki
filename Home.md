@@ -22,6 +22,7 @@ Welcome to the memo wiki!
 - [Applications](Arch-Linux-applications)
 - [[Power-management]]
 - [[Dual-booting]]
+- [Kernel-Compile-with-Arch-Build-System](Arch-Linux-Kernel-Compile)
 
 ### Ubuntu
 - [Initial-settings-ubuntu](Initial-settings-ubuntu)
