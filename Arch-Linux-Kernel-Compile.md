@@ -50,9 +50,10 @@ root@arch linux # grub-mkconfig > /boot/grub/grub.cfg
 ```
 
 > - keyservers
->   - [https://keys.openpgp.org](https://keys.openpgp.org)
->   - [https://keys.mailvelope.com](https://keys.mailvelope.com)
->   - [http://pgp.mit.edu](http://pgp.mit.edu) <- this is not work for me
+>   - [keys.openpgp.org](https://keys.openpgp.org)
+>   - [keys.gnupg.net](http://keys.gnupg.net)
+>   - [keys.mailvelope.com](https://keys.mailvelope.com)
+>   - [pgp.mit.edu](http://pgp.mit.edu) <- this is not work for me
 
 > [Kernel/Arch Build System](https://wiki.archlinux.org/index.php/Kernel/Arch_Build_System)
 > 
