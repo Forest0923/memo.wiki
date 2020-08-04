@@ -16,7 +16,7 @@ mori@arch linux % vim PKGBUILD
 ```
 mori@arch linux % makepkg -os
 => ERROR occured (about gpg key)
-mori@arch linux % gpg --keyserver key.openpgp.org --recv-keys 3B94A80E50A77C7
+mori@arch linux % gpg --keyserver keys.openpgp.org --recv-keys 3B94A80E50A77C7
 mori@arch linux % makepkg -os
 mori@arch linux % tree -C -L 2
 .
