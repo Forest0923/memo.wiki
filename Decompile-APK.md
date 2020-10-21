@@ -14,6 +14,7 @@
 - dex2jar
   - `yay -S dex2jar`
 - jd-cmd
+  - `yay -S jd-cmd`
   - <https://github.com/kwart/jd-cli>
 
 ## Commands
@@ -33,6 +34,14 @@ user@host decompiled $ dex2jar classes2.dex
 ```
 
 - Decompile:
+
+```
+user@host decompiled $ jd-cmd classes-dex2jar.jar -od src
+user@host decompiled $ jd-cmd classes2-dex2jar.jar -od src
+...
+```
+
+or
 
 ```
 user@host decompiled $ java -jar jd-cli.jar classes-dex2jar.jar -od src
