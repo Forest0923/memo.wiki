@@ -31,6 +31,9 @@ Welcome to the memo wiki!
 - [Applications](Ubuntu-applications)
 - [[Recovery-mode]]
 
+### Android
+- [[Decompile-APK]]
+
 ## Git
 - [[Github-ssh]]
 
