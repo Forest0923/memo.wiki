@@ -77,7 +77,7 @@ user@host local(master) % git commit --amend -CHEAD
 ```
 user@host local(master) % git lfs track large.file
 Tracking "large.file"
-user@host local(master) % git add .gitattributes && git commit -m "Track large large file"
+user@host local(master) % git add .gitattributes && git commit -m "Track large file"
 [master 03348c7] Track local large file
  1 file changed, 1 insertion(+)
  create mode 100644 .gitattributes
