@@ -1,7 +1,8 @@
 ## How to remove kernel
+
 - Remove the following entries.
 
-```
+```text
 /boot/vmlinuz-[version]
 /boot/initrd.img-[version]
 /boot/System.map-[version]
@@ -12,11 +13,12 @@
 
 - Update the grub configuration.
 
-```
+```sh
 update-grub
 ```
 
 ## Reference
+
 - How can I remove compiled kernel
   - https://askubuntu.com/questions/594443/how-can-i-remove-compiled-kernel
 - Kernel/Removal

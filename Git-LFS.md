@@ -1,6 +1,16 @@
+<!-- TOC -->
+
+- [About](#about)
+- [System](#system)
+- [Install & Setup](#install--setup)
+- [Use case](#use-case)
+
+<!-- /TOC -->
+
 ## About
 
-
+The maximum file size that can be uploaded to github is 100MB.
+Git Large File Storage enables to upload large file that is larger than 100MB.
 
 ## System
 

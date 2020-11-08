@@ -1,7 +1,16 @@
+<!-- TOC -->
+
+- [Installation](#installation)
+- [Basic usage](#basic-usage)
+- [Directory structure](#directory-structure)
+
+<!-- /TOC -->
+
 ## Installation
+
 - PlatformIO is written in Python. You can install following command:
 
-```
+```sh
 pip3 install platformio
 ```
 
@@ -23,9 +32,10 @@ pip3 install platformio
 |`pio device list`|Show list of device which is connected.|
 
 ## Directory structure
+
 - The directory structure looks like this.
 
-```
+```text
 ./
 ├── .gitignore
 ├── .pio

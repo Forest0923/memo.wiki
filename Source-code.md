@@ -1,8 +1,17 @@
+<!-- TOC -->
+
+- [Use Gist](#use-gist)
+- [Use `prism.js`](#use-prismjs)
+
+<!-- /TOC -->
+
 ## Use Gist
+
 - Copy script tag from up right of the Gist.
 - Paste script tag in the `body`.
 
 ## Use `prism.js`
+
 - [`prism.js`](https://prismjs.com/) is a syntax highlighter written in js.
 - Add the following code in the `head`.
 

@@ -1,16 +1,28 @@
+<!-- TOC -->
+
+- [Create style file (~.sty)](#create-style-file-sty)
+  - [Create new command](#create-new-command)
+  - [Create new environment](#create-new-environment)
+- [Add style files](#add-style-files)
+- [Tip: Where to put the files](#tip-where-to-put-the-files)
+
+<!-- /TOC -->
+
 ## Create style file (~.sty)
+
 ### Create new command
+
 - `\newcomand` and `\renewcommand` allow you to define new command.
 - Usage:
 
-```
+```tex
 \newcommand{\command-name}[argument-number][default]{definition}
 \renewcommand{\command-name}[argument-number][default]{definition}
 ```
 
 - Example:
 
-```
+```tex
 \newcommand{\myfig}[4][width=5cm]{
   \begin{figure}[H]
     \centering
@@ -22,17 +34,18 @@
 ```
 
 ### Create new environment
+
 - `\newenvironment` and `\renewenvironment` allow you to define new environment.
 - Usage:
 
-```
+```tex
 \newenvironment{environment-name}[argument-number][default]{before}{after}
 \renewenvironment{environment-name}[argument-number][default]{before}{after}
 ```
 
 - Example:
 
-```
+```tex
 \definecolor{code-bg}{rgb}{0.95, 0.95, 0.95}
 
 \newenvironment{code}[2][]
@@ -41,18 +54,20 @@
 ```
 
 ## Add style files
+
 - Put your file under `/usr/local/share/texmf/tex/latex` and execute `mktexlsr` as a root user.
 
-```
+```bash
 username@ubuntu:/usr/local/share/texmf/tex/latex/mypkg
 $ sudo mktexlsr
 ```
 
 ## Tip: Where to put the files
+
 You can get the path of texmf.conf like this.
 
-```
-$ kpsewhich -all texmf.cnf 
+```bash
+$ kpsewhich -all texmf.cnf
 /etc/texmf/web2c/texmf.cnf
 /usr/share/texmf/web2c/texmf.cnf
 /usr/share/texlive/texmf-dist/web2c/texmf.cnf
@@ -60,7 +75,7 @@ $ kpsewhich -all texmf.cnf
 
 When you look inside the file, you will found the following description.
 
-```
+```text
 ...
 73 % Local additions to the distribution trees.
 74 TEXMFLOCAL = /usr/local/share/texmf

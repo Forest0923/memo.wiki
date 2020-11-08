@@ -1,19 +1,30 @@
-## About minted
+<!-- TOC -->
+
+- [About](#about)
+- [Installation](#installation)
+- [Usage](#usage)
+
+<!-- /TOC -->
+
+## About
+
 - minted is a package that enable to add syntax highlight by using Pygments library.
 
 ## Installation
+
 - Pygments is written in Python and can be installed by pip
 
-```
+```sh
 pip install Pygments
 ```
 
 - Package minted is already installed if you use texlive.
 
 ## Usage
+
 - At the preamble add:
 
-```
+```tex
 \usepackage[cache=false]{minted}
 \usepackage{xcolor}
 
@@ -22,7 +33,7 @@ pip install Pygments
 
 - In the document, you can use syntax highlight like this:
 
-```
+```tex
 \begin{minted}[breaklines, linenos, frame=lines, bgcolor=code-bg]{c}
 #include <stdio.h>
 int main(){
@@ -33,7 +44,7 @@ int main(){
 
 - You can include source files by using `\inputminted`:
 
-```
+```tex
 \inputminted[breaklines, linenos, frame=lines, bgcolor=code-bg]{python}{src/hello.py}
 ```
 

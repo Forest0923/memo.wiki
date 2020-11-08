@@ -1,3 +1,11 @@
+<!-- TOC -->
+
+- [Array](#array)
+- [if](#if)
+- [for](#for)
+
+<!-- /TOC -->
+
 ## Array
 
 - Test code:
@@ -13,7 +21,7 @@ echo ${array[@]}
 
 - Output:
 
-```
+```text
 0
 0
 0 1 2
@@ -66,7 +74,7 @@ fi
 
 - Output:
 
-```
+```text
 val0 = 0
 false
 true
@@ -95,7 +103,7 @@ done
 
 - Output:
 
-```
+```text
 1
 2
 3

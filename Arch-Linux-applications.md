@@ -1,8 +1,28 @@
+<!-- TOC -->
+
+- [Package manager](#package-manager)
+- [Shell](#shell)
+- [Terminal](#terminal)
+- [Editor](#editor)
+- [Backup](#backup)
+- [Browser](#browser)
+- [Virtual Machine Monitor](#virtual-machine-monitor)
+- [Password manager](#password-manager)
+- [Anti virus](#anti-virus)
+- [Firewall](#firewall)
+- [Messaging apps](#messaging-apps)
+- [Office](#office)
+- [rclone-browser](#rclone-browser)
+- [Display theme, icon theme](#display-theme-icon-theme)
+- [Fonts](#fonts)
+
+<!-- /TOC -->
+
 ## Package manager
 
 - Yay
 
-```
+```sh
 git clone https://aur.archlinux.org/yay.git
 cd yay
 makepkg -si
@@ -12,7 +32,7 @@ makepkg -si
 
 - zsh
 
-```
+```sh
 sudo pacman -S zsh zsh-completions
 chsh -s $(which zsh)
 ```
@@ -21,31 +41,31 @@ chsh -s $(which zsh)
 
 - Alacritty
 
-```
+```sh
 sudo pacman -S alacritty
 ```
 
 - Xfce4 terminal
 
-```
+```sh
 sudo pacman -S xfce4-terminal
 ```
 
 - Gnome terminal
 
-```
+```sh
 yay -S gnome-terminal-transparency
 ```
 
 - tmux
 
-```
+```sh
 sudo pacman -S tmux
 ```
 
 - Power line
 
-```
+```sh
 sudo pacman -S powerline powerline-fonts
 ```
 
@@ -53,7 +73,7 @@ sudo pacman -S powerline powerline-fonts
 
 - VSCode
 
-```
+```sh
 yay -S visual-studio-code-bin
 ```
 
@@ -61,7 +81,7 @@ yay -S visual-studio-code-bin
 
 - Timeshift
 
-```
+```sh
 yay -S timeshift
 ```
 
@@ -69,7 +89,7 @@ yay -S timeshift
 
 - Brave browser (nightly)
 
-```
+```sh
 yay -S brave-nightly-bin
 ```
 
@@ -77,7 +97,7 @@ yay -S brave-nightly-bin
 
 - KVM
 
-```
+```sh
 sudo pacman -S virt-manager qemu qemu-arch-extra ovmf vde2 \
                ebtables dnsmasq bridge-utils openbsd-netcat
 sudo systemctl enable libvirtd.service
@@ -102,7 +122,7 @@ sudo vim br10.xml
 + </network>
 ```
 
-```
+```sh
 sudo virsh net-define br10.xml
 sudo virsh net-start br10
 sudo virsh net-autostart br10
@@ -110,7 +130,7 @@ sudo virsh net-autostart br10
 
 - VirtualBox
 
-```
+```sh
 sudo pacman -S virtualbox virtualbox-host-modules-arch
 reboot
 ```
@@ -119,7 +139,7 @@ reboot
 
 - Bitwarden
 
-```
+```sh
 yay -S bitwarden-bin
 ```
 
@@ -127,7 +147,7 @@ yay -S bitwarden-bin
 
 - clamav
 
-```
+```sh
 sudo pacman -S clamav clamtk
 sudo freshclam
 sudo systemctl start clamav-freshclam.service
@@ -138,7 +158,7 @@ sudo systemctl enable clamav-daemon.service
 
 ## Firewall
 
-```
+```sh
 sudo pacman -S gufw
 sudo systemctl start ufw
 sudo systemctl enable ufw
@@ -149,13 +169,13 @@ sudo ufw enable
 
 - Discord
 
-```
+```sh
 yay -S discord
 ```
 
 - Slack
 
-```
+```sh
 yay -S slack-desktop
 ```
 
@@ -163,7 +183,7 @@ yay -S slack-desktop
 
 - LibreOffice
 
-```
+```sh
 sudo pacman -S libreoffice
 ```
 
@@ -171,14 +191,14 @@ sudo pacman -S libreoffice
 
 ## Display theme, icon theme
 
-```
+```sh
 yay -S matcha-gtk-theme
 sudo pacman -S papirus-icon-theme breeze
 ```
 
 ## Fonts
 
-```
+```sh
 sudo pacman -S otf-ipaexfont
 yay -S ttf-ms-fonts
 yay -S ttf-windows

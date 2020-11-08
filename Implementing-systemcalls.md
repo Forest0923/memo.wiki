@@ -1,4 +1,13 @@
+<!-- TOC -->
+
+- [System](#system)
+- [diff](#diff)
+- [Test](#test)
+
+<!-- /TOC -->
+
 ## System
+
 - Linux kernel 5.8.x
 
 ## diff
@@ -75,6 +84,7 @@ index 000000000000..1ead3f6f4d94
 ```
 
 ## Test
+
 - Test program:
 
 ```c
@@ -92,7 +102,7 @@ int main(int argc, char **argv)
 
 - Result:
 
-```
+```text
 user@host ~ $ dmesg -w
 ...
 [  169.128284] hello_syscall: Hello world!

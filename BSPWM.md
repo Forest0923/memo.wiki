@@ -1,111 +1,111 @@
-## System
+<!-- TOC -->
 
-- Preinstalled OS: Windows 10 (64 bit Home)
-- CPU: Intel
-- GPU: Nvidia
-- SSD
-    - win
-    - linux
+- [Goal](#goal)
+- [Install Arch](#install-arch)
+  - [Keymap](#keymap)
+  - [Mirrorlist](#mirrorlist)
+  - [Disk Partitioning](#disk-partitioning)
+  - [Base Install](#base-install)
+  - [fstab](#fstab)
+  - [chroot](#chroot)
+  - [Localization](#localization)
+  - [Set hostname and hosts](#set-hostname-and-hosts)
+  - [Root password](#root-password)
+  - [Install grub and etc](#install-grub-and-etc)
+  - [Grub install](#grub-install)
+  - [Systemd (Network Manager and Bluetooth)](#systemd-network-manager-and-bluetooth)
+  - [Add user](#add-user)
+  - [Exit chroot](#exit-chroot)
+  - [Graphic driver](#graphic-driver)
+- [BSPWM](#bspwm)
+  - [Customize](#customize)
+
+<!-- /TOC -->
 
 ## Goal
 
-- Dual booting Windows 10 and Arch Linux
-- Arch Linux with BTRFS
-- Install BSPWM on Arch
+- Install BSPWM on Arch Linux
 
-## Commands
+## Install Arch
+
+### Keymap
 
 - Set keymaps:
 
-```
+```sh
 loadkeys jp106
 ```
 
+### Mirrorlist
+
 - Optimize mirror list:
 
-```
+```sh
 pacman -Syyy
 pacman -S reflector
 reflector -c Japan --sort rate --save /etc/pacman.d/mirrorlist
 ```
 
-- Find windows EFI partition:
+### Disk Partitioning
 
-```
-fdisk -l
-```
+- Disk partitioning with fdisk (Linux File System only):
 
-- In my case:
-    - sda: HDD 1TB
-    - sdb: SSD 256GB (Windows)
-        - sdb1: EFI
-        - sdb2: Microsoft reserved
-        - sdb3: C drive
-        - sdb4: recovery
-    - sdc: SSD 512GB (for Linux)
-    - sdd: Boot USB
-
-- Disk partitioning:
-
-```
-fdisk /dev/sdc
+```sh
+gdisk /dev/vda
 ```
 
-```
-g
-n
-(Enter)
-(Enter)
-(Enter)
-w
+- Format partitions:
+
+```sh
+mkfs.fat -F32 /dev/vda1
+mkfs.btrfs /dev/vda2
 ```
 
-- Formatting:
+- Mount partitions (create subvolume):
 
-```
-mkfs.btrfs /dev/sdb1
-```
-
-- Mount partitions:
-
-```
-mount /dev/sdb1 /mnt
+```sh
+mount /dev/vda2 /mnt
 btrfs su cr /mnt/@
 umount /mnt
-mount -o compress=lzo,subvol=@ /dev/sdb1 /mnt
+mount -o compress=lzo,subvol=@ /dev/vda2 /mnt
 mkdir -p /mnt/boot/efi
-mount /dev/sda2 /mnt/boot/efi
-
-mkdir /mnt/windows_c
-mount /dev/sda4 /mnt/windows_c
-
-mkdir /mnt/windows_d
-mount /dev/sdc1 /mnt/windows_d
+mount /dev/vda1 /mnt/boot/efi
 ```
+
+### Base Install
 
 - Install base packages:
 
+```sh
+pacstrap /mnt base linux linux-firmware vim
 ```
-pacstrap /mnt base linux linux-firmware vim intel-ucode
-```
+
+### fstab
 
 - Generate fstab file:
 
-```
+```sh
 genfstab -U /mnt >> /mnt/etc/fstab
 ```
 
-- chroot
+### chroot
 
-```
+```sh
 arch-chroot /mnt
 ```
 
-- Localization:
+### Localization
 
-```
+- Hardware clock:
+
+```sh
 ln -sf /usr/share/zoneinfo/Asia/Tokyo /etc/localtime
 hwclock --systohc
+```
+
+- locale:
+
+```sh
 vim /etc/locale.gen
 ```
 
@@ -114,15 +114,17 @@ vim /etc/locale.gen
 + en_US.UTF-8 UTF-8
 ```
 
-```
+```sh
 locale-gen
 echo LANG=en_US.UTF-8 >> /etc/locale.conf
 echo KEYMAP=jp106 >> /etc/vconsole.conf
 ```
 
-- Set hostname and hosts:
+### Set hostname and hosts
 
-```
+- Hostname:
+
+```sh
 vim /etc/hostname
 ```
 
@@ -130,7 +132,9 @@ vim /etc/hostname
 + arch
 ```
 
-```
+- Hosts:
+
+```sh
 vim /etc/hosts
 ```
 
@@ -140,44 +144,54 @@ vim /etc/hosts
 + 127.0.1.1   arch.localdomain    arch
 ```
 
+### Root password
+
 - Set root password:
 
-```
+```sh
 passwd
 ```
 
+### Install grub and etc
+
 - Install bootloader, network tools, and etc:
 
-```
+```sh
 pacman -S grub efibootmgr networkmanager network-manager-applet wireless_tools \
 wpa_supplicant dialog os-prober mtools dosfstools base-devel linux-headers \
 reflector git bluez bluez-utils pulseaudio-bluetooth ntfs-3g
 ```
 
+### Grub install
+
 - Grub install and make config:
 
-```
+```sh
 grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=GRUB
 grub-mkconfig -o /boot/grub/grub.cfg
 ```
 
+### Systemd (Network Manager and Bluetooth)
+
 - Activate services:
 
-```
+```sh
 systemctl enable NetworkManager
 systemctl enable bluetooth
 ```
 
+### Add user
+
 - Add user:
 
-```
+```sh
 useradd -mG wheel mori
 passwd mori
 ```
 
 - Give priviledge:
 
-```
+```sh
 EDITOR=vim visudo
 ```
 
@@ -186,38 +200,35 @@ EDITOR=vim visudo
 + %wheel all=(all) all
 ```
 
+### Exit chroot
+
 - Reboot:
 
-```
+```sh
 exit
 umount -a
 reboot
 ```
 
+### Graphic driver
+
 - Graphic card:
 
-```
-sudo pacman -S nvidia nvidia-utils
+```sh
+sudo pacman -S nvidia nvidia-utils nvidia-dkms
 ```
 
-- Copy fonts from windows:
-
-```
-sudo mkdir /usr/share/fonts/WindowsFonts
-sudo cp /windows/Windows/Fonts/* /usr/share/fonts/WindowsFonts/
-sudo chmod 644 /usr/share/fonts/WindowsFonts/*
-fc-cache -f
-```
+## BSPWM
 
 - Display server, window manager and etc.:
 
-```
+```sh
 sudo pacman -S xorg xorg-xinit bspwm picom dmenu sxhkd nitrogen alacritty firefox arandr
 ```
 
 - Create config files:
 
-```
+```sh
 mkdir .config/bspwm
 mkdir .config/sxhkd
 cp /usr/share/doc/bspwm/examples/bspwmrc .config/bspwm/
@@ -226,7 +237,7 @@ cp /usr/share/doc/bspwm/examples/sxhkdrc .config/sxhkd/
 
 - Change terminal emulator:
 
-```
+```sh
 vim /.config/sxhkd/sxhkdrc
 ```
 
@@ -238,7 +249,7 @@ super + Return
 
 - xinitrc:
 
-```
+```sh
 cp /etc/X11/xinit/xinitrc .xinitrc
 vim .xinitrc
 ```
@@ -256,7 +267,7 @@ vim .xinitrc
 
 - picom:
 
-```
+```sh
 sudo vim /etc/xdg/picom.conf
 ```
 
@@ -267,15 +278,15 @@ sudo vim /etc/xdg/picom.conf
 
 - Start window manager:
 
-```
+```sh
 startx
 ```
 
-## Customize
+### Customize
 
 - Change resolution:
 
-```
+```sh
 arandr  # choose resolution and save as a shell script
 chmod +x .screenlayout/dislay.sh
 vim .xinitrc
@@ -289,13 +300,13 @@ picom -f &
 
 - Restart window manager after leave bspwm (super + alt + q):
 
-```
+```sh
 startx
 ```
 
 - Cursor:
 
-```
+```sh
 vim .xinitrc
 ```
 
@@ -307,9 +318,9 @@ picom -f &
 ```
 
 - Nitrogen
-    - Preferences > Add > Pictures > OK > Apply
+  - Preferences > Add > Pictures > OK > Apply
 
-```
+```sh
 vim .xinitrc
 ```
 
@@ -320,4 +331,3 @@ nitrogen --restore &
 xsetroot -cursor_name left_ptr
 picom -f &
 ```
-

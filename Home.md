@@ -1,6 +1,25 @@
 Welcome to the memo wiki!
+<!-- TOC -->
+
+- [Linux](#linux)
+  - [Commands](#commands)
+  - [Arch Linux](#arch-linux)
+  - [Ubuntu](#ubuntu)
+  - [Android](#android)
+- [Git](#git)
+- [Rust](#rust)
+- [Shell Script](#shell-script)
+- [LaTeX](#latex)
+- [Web tools](#web-tools)
+- [Functional programming](#functional-programming)
+- [emacs](#emacs)
+- [HariboteOS](#hariboteos)
+- [Security](#security)
+
+<!-- /TOC -->
 
 ## Linux
+
 - [[Install-kernel]]
 - [[Remove-kernel]]
 - [[Firmware-update]]
@@ -14,36 +33,49 @@ Welcome to the memo wiki!
 > [SYSTEMD のユニットファイルの作成および変更](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/system_administrators_guide/sect-managing_services_with_systemd-unit_files)
 
 ### Commands
+
 - [[File-compression-and-decompression]]
 - [[File-encoding]]
 - [[ffmpeg]]
 - [[platformio]]
 
 ### Arch Linux
-- [Install](Arch-Linux)
+
+- [Install](Arch-Linux-Install)
 - [Applications](Arch-Linux-applications)
 - [[Power-management]]
-- [[Dual-booting]]
-- [Kernel-Compile-with-Arch-Build-System](Arch-Linux-Kernel-Compile)
+- [[Dual-Booting]]
+- [[BSPWM]]
+- [[Arch-Build-System]]
 
 ### Ubuntu
+
 - [Initial-settings-ubuntu](Initial-settings-ubuntu)
 - [Applications](Ubuntu-applications)
 - [[Recovery-mode]]
 
 ### Android
+
 - [[Decompile-APK]]
 
 ## Git
+
 - [[Github-ssh]]
+- [[Git-LFS]]
 
 ## Rust
+
 - [[Install-Rust]]
 - [[List-in-Rust]]
 
 > [Rust playground (https://play.rust-lang.org/)](https://play.rust-lang.org/)
 
+## Shell Script
+
+- [[Shell-Script]]
+
 ## LaTeX
+
 - [[Texlive]]
 - [[Cheatsheet]]
 - [[Cheatsheet2]]
@@ -51,15 +83,22 @@ Welcome to the memo wiki!
 - [[minted]]
 
 ## Web tools
+
 - [[MathJax]]
 - [[Source-code]]
 
 ## Functional programming
+
 - [[Curry]]
 
 ## emacs
+
 - [[nw-mode]]
 
 ## HariboteOS
+
 - [[HariboteOS-with-ubuntu]]
 
+## Security
+
+- [[GPG-key]]

@@ -1,7 +1,16 @@
-# System
+<!-- TOC -->
+
+- [System](#system)
+- [diff](#diff)
+- [Test](#test)
+
+<!-- /TOC -->
+
+## System
+
 - Linux kernel 5.8.x
 
-# diff
+## diff
 
 ```diff
 diff --git a/Makefile b/Makefile
@@ -95,7 +104,8 @@ index 000000000000..04bf6fbd4efb
 +asmlinkage long hello_hypercall1(int arg1);
 ```
 
-# Test
+## Test
+
 - Test code (on guest):
 
 ```c
@@ -115,7 +125,7 @@ int main(int argc, char **argv)
 
 - Log (on host):
 
-```
+```text
 user@host ~ % sudo cat /sys/kernel/tracing/trace
 # tracer: nop
 #

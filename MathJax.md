@@ -1,4 +1,12 @@
-## MathJax
+<!-- TOC -->
+
+- [About](#about)
+- [Usage](#usage)
+
+<!-- /TOC -->
+
+## About
+
 - It is easy to add MathJax to your web site.
 - All you have to do is add following script tag in the body tag.
 
@@ -7,6 +15,7 @@
 ```
 
 ## Usage
+
 - General:
 
 ```latex

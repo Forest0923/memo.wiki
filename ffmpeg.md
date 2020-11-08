@@ -1,6 +1,13 @@
+<!-- TOC -->
+
+- [Installation](#installation)
+- [Usage](#usage)
+
+<!-- /TOC -->
+
 ## Installation
 
-```
+```sh
 sudo apt install ffmpeg
 ```
 

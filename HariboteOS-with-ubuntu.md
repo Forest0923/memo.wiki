@@ -1,47 +1,61 @@
+<!-- TOC -->
+
+- [Binary editor](#binary-editor)
+- [Assembler](#assembler)
+- [C compiler](#c-compiler)
+- [Make OS image](#make-os-image)
+- [Emulator](#emulator)
+
+<!-- /TOC -->
+
 ## Binary editor
+
 - hexedit
 - Install:
 
-```
-$ sudo apt install hexedit
+```sh
+sudo apt install hexedit
 ```
 
 - ghex
 - Install:
 
-```
-$ sudo apt install ghex
+```sh
+sudo apt install ghex
 ```
 
 ## Assembler
+
 - nasm (or gas)
 - Usage:
 
-```
-$ nasm input.asm -o output (-l output.lst)
+```sh
+nasm input.asm -o output (-l output.lst)
 ```
 
 ## C compiler
+
 - gcc
 - Usage:
 
-```
-$ gcc -march=i486 -m32 -fno-pie -nostdlib -T [linkerfile] -g *.c *.o -o bootpack.bin
+```sh
+gcc -march=i486 -m32 -fno-pie -nostdlib -T [linkerfile] -g *.c *.o -o bootpack.bin
 ```
 
 ## Make OS image
+
 - Merge asmhead.bin and bootpack.bin:
 
-```
-$ cat asmhead.bin bootpack.bin > os.sys
+```sh
+cat asmhead.bin bootpack.bin > os.sys
 ```
 
 - mtools
 - Usage:
 
-```
-$ mformat -f 1440 -C -B ipl.bin -i os.img ::
-$ mcopy -i os.img os.sys ::
+```sh
+mformat -f 1440 -C -B ipl.bin -i os.img ::
+mcopy -i os.img os.sys ::
 ```
 
 - Meaning of options:
@@ -53,18 +67,18 @@ $ mcopy -i os.img os.sys ::
 | -B | Boot sector |
 
 ## Emulator
+
 - qemu (or VirtualBox)
 - Installation:
 
-```
-$ sudo apt install qemu
+```sh
+sudo apt install qemu
 ```
 
 - Usage:
 
-```
-$ qemu-system-i386 -fda os.img
+```sh
+qemu-system-i386 -fda os.img
 ```
 
 - Option "-fda" means use of floppy disk 
-

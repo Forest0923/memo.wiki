@@ -1,9 +1,24 @@
+<!-- TOC -->
+
+- [Expression](#expression)
+  - [Expression Numbers](#expression-numbers)
+  - [Align Equivalents](#align-equivalents)
+  - [Simultaneous Equations](#simultaneous-equations)
+  - [Matrix](#matrix)
+- [Source Code](#source-code)
+- [Figures](#figures)
+- [Table](#table)
+- [Footnote](#footnote)
+
+<!-- /TOC -->
+
 ## Expression
-### Expression numbers
+
+### Expression Numbers
 
 - If you need expression numbers:
 
-```
+```tex
 \begin{eqnarray}
   y=\alpha x + \beta
 \end{eqnarray}
@@ -11,15 +26,15 @@
 
 - If you don't need expression numbers:
 
-```
+```tex
 \[
   y=\alpha x + \beta
 \]
 ```
 
-### To align equivalents, use:
+### Align Equivalents
 
-```
+```tex
 \[
   \cos 2 \alpha &=& \cos^2 \alpha - \sin^2 \alpha\\
   &=& 2 \cos^2 \alpha - 1\\
@@ -35,9 +50,9 @@
 \end{eqnarray}
 ```
 
-### Simultaneous equations:
+### Simultaneous Equations
 
-```
+```tex
 \begin{eqnarray}
   \begin{cases}
     \left(x_1 - 2\right)^2 + x_2^2 + x_3^2 = 1\\
@@ -54,9 +69,9 @@
 \end{numcases}
 ```
 
-### Matrix:
+### Matrix
 
-```
+```tex
 \begin{eqnarray}
 \left(
 \begin{array}{ccccc}
@@ -70,10 +85,11 @@ a_{n1} & \cdots & a_{ni} & \cdots & a_{nn}
 \end{eqnarray}
 ```
 
-## Source code
+## Source Code
+
 - minted
 
-```
+```tex
 \begin{minted}[linenos, breaklines, frame=lines]{c}
 #include <stdio.h>
 int main(){
@@ -89,7 +105,7 @@ int main(){
 
 ## Figures
 
-```
+```tex
 % Command written below need `\usepackage{here}`
 \begin{figure}[H]
   \centering
@@ -101,7 +117,7 @@ int main(){
 
 ## Table
 
-```
+```tex
 % Command written below need `\usepackage{here}`
 \begin{table}[H]
   \centering
@@ -121,6 +137,6 @@ int main(){
 
 ## Footnote
 
-```
+```tex
 \footnote[number]{text}
 ```

@@ -1,3 +1,11 @@
+<!-- TOC -->
+
+- [System](#system)
+- [Tools](#tools)
+- [Commands](#commands)
+
+<!-- /TOC -->
+
 <!---
 /data/app/*
 /storage/emulated/0/Download
@@ -21,30 +29,31 @@
 
 - Decompress:
 
-```
-user@host ~ $ apktool d -s -o decompiled base.apk
+```sh
+apktool d -s -o decompiled base.apk
 ```
 
 - Convert `.dex` files to `.jar`:
 
-```
-user@host decompiled $ dex2jar classes.dex
-user@host decompiled $ dex2jar classes2.dex
+```sh
+cd decompiled
+dex2jar classes.dex
+dex2jar classes2.dex
 ...
 ```
 
 - Decompile:
 
-```
-user@host decompiled $ jd-cmd classes-dex2jar.jar -od src
-user@host decompiled $ jd-cmd classes2-dex2jar.jar -od src
+```sh
+jd-cmd classes-dex2jar.jar -od src
+jd-cmd classes2-dex2jar.jar -od src
 ...
 ```
 
 or
 
-```
-user@host decompiled $ java -jar jd-cli.jar classes-dex2jar.jar -od src
-user@host decompiled $ java -jar jd-cli.jar classes2-dex2jar.jar -od src
+```sh
+java -jar jd-cli.jar classes-dex2jar.jar -od src
+java -jar jd-cli.jar classes2-dex2jar.jar -od src
 ...
 ```
