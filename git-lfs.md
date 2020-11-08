@@ -1,5 +1,7 @@
 ## About
 
+
+
 ## System
 
 - Arch Linux
@@ -20,17 +22,17 @@ git lfs install
 
 ## Use case
 
-- Directory state is:
+- Current directory has two files (hello.txt is small enough and large.file is larger than 100MB:
 
 ```
-user@host local(master) % ls
+user@host local % ls
 hello.txt large.file
 ```
 
 - git init:
 
 ```
-user@host local(master) % git init
+user@host local % git init
 user@host local(master) % git remote add origin git@github.com:user/git-lfs-test.git
 ```
 
