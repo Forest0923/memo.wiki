@@ -1,40 +1,45 @@
-<!-- TOC -->
-
-- [System](#system)
-- [fwupdmgr](#fwupdmgr)
-- [In case, updates don't apply](#in-case-updates-dont-apply)
-
-<!-- /TOC -->
-
 ## System
 
-- OS: Ubuntu 18.04 (64bit)
+- OS: Ubuntu 18.04 (64bit), Arch
 - Device: Thinkpad X1 Carbon (6th)
 
-## fwupdmgr
+## Install
 
-- Install
+- Install `fwupd` with:
 
 ```sh
+# Ubuntu
 sudo apt install fwupd
+# Arch
+sudo pacman -S fwupd
 ```
 
-- Check device for updates
+## Usage
+
+- Refresh data from server:
+
+```sh
+fwupdmgr refresh
+```
+
+- Check device for updates:
 
 ```sh
 fwupdmgr get-updates
 ```
 
-- Update
+- Update and install:
 
 ```sh
 fwupdmgr update
 ```
 
-## In case, updates don't apply
+## Tips
 
-- Download .cab file
-- Install
+- If the update does not apply, follow the steps below.
+
+1. Download .cab file
+2. Install:
 
 ```sh
 fwupdmgr install [path-to-.cab]
