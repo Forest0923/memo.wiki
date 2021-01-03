@@ -14,7 +14,7 @@
 - Install texlive and language package:
 
 ```sh
-sudo pacman -S texlive-most texlive-langjapanese
+sudo pacman -S texlive-full texlive-langjapanese
 ```
 
 - Add jlisting.sty:
