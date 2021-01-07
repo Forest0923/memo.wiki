@@ -8,6 +8,7 @@
 | tar.bz2   | `tar -acvf output.tar.bz2 dir`    | `tar -xvf input.tar.bz2`  |
 | tar.xz    | `tar -acvf output.tar.xz dir`     | `tar -xvf input.tar.xz`   |
 | lzh       | `lha -c output.lzh dir`           | `lha -x input.lzh`        |
+| bz2       | `bzip2 -z input.file`             | `bzip2 -dk input.bz2`     |
 
 ## Meaning of options (tar)
 
