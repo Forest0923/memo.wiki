@@ -17,6 +17,12 @@
 sudo pacman -S texlive-most texlive-langjapanese
 ```
 
+- Downloads jlisting.sty from <https://osdn.net/projects/mytexpert/downloads/26068/jlisting.sty.bz2/> and decompress:
+
+```sh
+bzip2 -dk jlisting.sty
+```
+
 - Add jlisting.sty:
 
 ```sh
