@@ -34,7 +34,7 @@ ssh-add ~/.ssh/id_rsa_github
 ### Adding to GitHub account
 
 ```sh
-xclip -sel clip < ~/.ssh/id_rsa.pub
+xclip -sel clip < ~/.ssh/id_rsa_github.pub
 ```
 
 > Reference:
