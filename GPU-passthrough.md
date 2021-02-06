@@ -64,3 +64,5 @@ lspci -nn | grep NVIDIA
 - MODULES=(btrfs)
 + MODULES=(btrfs vfio vfio_iommu_type1 vfio_pci vfio_virqfd nouveau)
 ```
+
+- Reboot
