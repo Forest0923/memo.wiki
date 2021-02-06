@@ -52,3 +52,15 @@ lspci -nn | grep NVIDIA
 
 - ID: `10de:1f08`, `10de:10f9`, `10de:1ada`, `10de:1adb`
 
+- /etc/modprobe.d/vfio.conf
+
+```diff
++ options vfio-pci ids=10de:1f08, 10de:10f9, 10de:1ada, 10de:1adb
+```
+
+- /etc/mkinitcpio.conf
+
+```diff
+- MODULES=(btrfs)
++ MODULES=(btrfs vfio vfio_iommu_type1 vfio_pci vfio_virqfd nouveau)
+```
