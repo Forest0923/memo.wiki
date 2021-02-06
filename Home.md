@@ -2,6 +2,7 @@ Welcome to the memo wiki!
 <!-- TOC -->
 
 - [Linux](#linux)
+  - [Development](#development)
   - [Commands](#commands)
   - [Arch Linux](#arch-linux)
   - [Ubuntu](#ubuntu)
