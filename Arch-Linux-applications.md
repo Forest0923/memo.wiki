@@ -28,6 +28,14 @@ cd yay
 makepkg -si
 ```
 
+- Paru
+
+```sh
+git clone https://aur.archlinux.org/paru
+cd paru
+makepkg -si
+```
+
 ## Shell
 
 - zsh
