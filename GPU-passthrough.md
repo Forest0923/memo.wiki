@@ -67,10 +67,12 @@ lspci -nn | grep NVIDIA
 
 - Reboot
 
-## Install VMs
+---
 
 > References
 > 
 > <https://zenn.dev/190ikp/articles/vagrant_libvirt_gpu>
+>
 > <https://github.com/vanities/GPU-Passthrough-Arch-Linux-to-Windows10>
+>
 > <https://github.com/bryansteiner/gpu-passthrough-tutorial>
