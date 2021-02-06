@@ -20,6 +20,8 @@ Welcome to the memo wiki!
 
 ## Linux
 
+### Development
+
 - [[Install-kernel]]
 - [[Remove-kernel]]
 - [[Firmware-update]]
