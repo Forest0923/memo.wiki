@@ -42,6 +42,7 @@ Welcome to the memo wiki!
 - [[ffmpeg]]
 - [[platformio]]
 - [[L2TP-IPsec]]
+- [[日本語入力]]
 
 ### Arch Linux
 
