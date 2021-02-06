@@ -43,6 +43,7 @@ Welcome to the memo wiki!
 - [[platformio]]
 - [[L2TP-IPsec]]
 - [[日本語入力]]
+- [[vconsole-keymaps]]
 
 ### Arch Linux
 
