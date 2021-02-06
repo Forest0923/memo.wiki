@@ -41,11 +41,14 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 lspci -nn | grep NVIDIA
 ```
 
-- Output is:
+- Output:
 
 ```
-01:00.0 VGA compatible controller [0300]: NVIDIA Corporation TU106 [GeForce RTX 2060 Rev. A] [**10de:1f08**] (rev a1)
+01:00.0 VGA compatible controller [0300]: NVIDIA Corporation TU106 [GeForce RTX 2060 Rev. A] [10de:1f08] (rev a1)
 01:00.1 Audio device [0403]: NVIDIA Corporation TU106 High Definition Audio Controller [10de:10f9] (rev a1)
 01:00.2 USB controller [0c03]: NVIDIA Corporation TU106 USB 3.1 Host Controller [10de:1ada] (rev a1)
 01:00.3 Serial bus controller [0c80]: NVIDIA Corporation TU106 USB Type-C UCSI Controller [10de:1adb] (rev a1)
 ```
+
+- ID: `10de:1f08`, `10de:10f9`, `10de:1ada`, `10de:1adb`
+
