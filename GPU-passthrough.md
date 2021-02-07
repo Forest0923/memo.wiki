@@ -95,13 +95,13 @@ lspci -nn | grep NVIDIA
       <relaxed state="on"/>
       <vapic state="on"/>
       <spinlocks state="on" retries="8191"/>
-+       <vendor_id state="on" value="0123456789ab"/>
++     <vendor_id state="on" value="0123456789ab"/>
     </hyperv>
-+     <kvm>
-+       <hidden state="on"/>
-+     </kvm>
++   <kvm>
++     <hidden state="on"/>
++   </kvm>
     <vmport state="off"/>
-+     <ioapic driver="kvm"/>
++   <ioapic driver="kvm"/>
   </features>
 ```
 
