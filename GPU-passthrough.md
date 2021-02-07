@@ -65,6 +65,12 @@ lspci -nn | grep NVIDIA
 + MODULES=(btrfs vfio vfio_iommu_type1 vfio_pci vfio_virqfd nouveau)
 ```
 
+- Update:
+
+```sh
+sudo mkinitcpio -g /boot/linux-custom.img
+```
+
 - Reboot
 
 ## Create VM
