@@ -44,6 +44,7 @@ Welcome to the memo wiki!
 - [[L2TP-IPsec]]
 - [[日本語入力]]
 - [[vconsole-keymaps]]
+- [[GPU-passthrough]]
 
 ### Arch Linux
 
