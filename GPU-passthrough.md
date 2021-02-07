@@ -1,8 +1,8 @@
 ## System
 
 - Arch Linux
-- CPU: Intel
-- GPT: Nvidia
+- CPU: Intel Core-i9 9900K (8 cores, 16 threads)
+- GPT: Nvidia RTX 2060
 
 ## Initialization
 
@@ -66,6 +66,44 @@ lspci -nn | grep NVIDIA
 ```
 
 - Reboot
+
+## Create VM
+
+- Overview
+  - Chipset: Q35
+  - Firmware: UEFI
+- CPU
+  - Uncheck `Copy host CPU configuration` and choose `host-passthrough` as model.
+  - Manualy set CPU topology
+    - Sockets: 1
+    - Cores: 7
+    - Threads: 2
+- Memory
+  - 16384 MiB
+- NIC
+  - Network source: Virtual network 'bridge100'
+  - Device model: e1000e
+- Add usb devices for VM.
+- Add PCI devices (GPU).
+- Edit XML:
+
+```diff
+  <features>
+    <acpi/>
+    <apic/>
+    <hyperv>
+      <relaxed state="on"/>
+      <vapic state="on"/>
+      <spinlocks state="on" retries="8191"/>
++       <vendor_id state="on" value="0123456789ab"/>
+    </hyperv>
++     <kvm>
++       <hidden state="on"/>
++     </kvm>
+    <vmport state="off"/>
++     <ioapic driver="kvm"/>
+  </features>
+```
 
 ---
 
