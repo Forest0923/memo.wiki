@@ -25,7 +25,6 @@ Welcome to the memo wiki!
 
 - [[Install-kernel]]
 - [[Remove-kernel]]
-- [[Firmware-update]]
 - [[Implementing-systemcalls]]
 - [[Implementing-hypercalls]]
 
@@ -45,6 +44,7 @@ Welcome to the memo wiki!
 - [[日本語入力]]
 - [[vconsole-keymaps]]
 - [[GPU-passthrough]]
+- [[Firmware-update]]
 
 ### Arch Linux
 
