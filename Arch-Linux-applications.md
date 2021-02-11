@@ -42,7 +42,7 @@ makepkg -si
 
 ```sh
 sudo pacman -S zsh zsh-completions
-chsh -s $(which zsh)
+chsh -s $(which zsh) # or chsh -s /bin/zsh
 ```
 
 ## Terminal
