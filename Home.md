@@ -80,6 +80,7 @@ Welcome to the memo wiki!
 
 - [[Install-Rust]]
 - [[List-in-Rust]]
+- [[Sort-Algorithms]]
 
 > [Rust playground (https://play.rust-lang.org/)](https://play.rust-lang.org/)
 
