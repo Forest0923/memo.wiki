@@ -2,6 +2,15 @@
 
 - Implement basic sort algorithms in rust.
 
+## Dependency
+
+- Cargo.toml:
+
+```toml
+[dependencies]
+rand = "0.8"
+```
+
 ## Code
 
 ```rust
