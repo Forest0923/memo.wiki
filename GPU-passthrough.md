@@ -111,10 +111,21 @@ sudo mkinitcpio -g /boot/linux-custom.img
   </features>
 ```
 
+## Benchmark
+
+- Core i9-9900K native:
+
+![Core-i9-9900K-native](https://github.com/Forest0923/memo/blob/master/images/ffbench_i9-9900k_native.png)
+
+- Core i9-9900K VM:
+
+![Core-i9-9900K-VM](https://github.com/Forest0923/memo/blob/master/images/ffbench_i9-9900k_vm_h.png)
+![Core-i9-9900K-VM-taskmanager](https://github.com/Forest0923/memo/blob/master/images/ffbench_i9-9900k_vm_h_taskmanager.png)
+
 ---
 
 > References
-> 
+>
 > <https://zenn.dev/190ikp/articles/vagrant_libvirt_gpu>
 >
 > <https://github.com/vanities/GPU-Passthrough-Arch-Linux-to-Windows10>
