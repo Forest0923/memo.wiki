@@ -31,7 +31,7 @@ sibling(X,Y) :-
     parent_child(Z, Y).
 ```
 
-- Start intaractive shell with `swipl`.
+- Start interactive shell with `swipl`.
 
 ```text
 $ swipl
