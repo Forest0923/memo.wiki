@@ -8,11 +8,14 @@ Welcome to the memo wiki!
   - [Ubuntu](#ubuntu)
   - [Android](#android)
 - [Git](#git)
-- [Rust](#rust)
-- [Shell Script](#shell-script)
+- [Programming](#programming)
+  - [Rust](#rust)
+  - [Shell Script](#shell-script)
+  - [Haskell](#haskell)
+  - [Prolog](#prolog)
+  - [Curry](#curry)
 - [LaTeX](#latex)
 - [Web tools](#web-tools)
-- [Functional programming](#functional-programming)
 - [emacs](#emacs)
 - [HariboteOS](#hariboteos)
 - [Security](#security)
@@ -71,16 +74,30 @@ Welcome to the memo wiki!
 - [[Github-ssh]]
 - [[Git-LFS]]
 
-## Rust
+## Programming
+
+### Rust
 
 - [[Install-Rust]]
 - [[List-in-Rust]]
 
 > [Rust playground (https://play.rust-lang.org/)](https://play.rust-lang.org/)
 
-## Shell Script
+### Shell Script
 
 - [[Shell-Script]]
+
+### Haskell
+
+- [[Install-Haskell]]
+
+### Prolog
+
+- [[Install-Prolog]]
+
+### Curry
+
+- [[Install-Curry]]
 
 ## LaTeX
 
@@ -94,10 +111,6 @@ Welcome to the memo wiki!
 
 - [[MathJax]]
 - [[Source-code]]
-
-## Functional programming
-
-- [[Curry]]
 
 ## emacs
 
@@ -115,5 +128,4 @@ Welcome to the memo wiki!
 
 - Chisel
 - RISC-V
-- Haskell
 - Rust
