@@ -22,7 +22,7 @@
 ## Settings for Ubuntu 18.04 on VirtualBox
 
 ```sh
-wget https://github.com/Forest0923/memo/wiki/settings_ubuntu_18_20.sh
+wget https://github.com/Forest0923/memo/blob/master/scripts/settings_ubuntu_18_20.sh
 chmod 755 settings_ubuntu_18_20.sh
 sudo ./settings_ubuntu_18_20.sh
 ```
