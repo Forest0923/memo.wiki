@@ -80,6 +80,12 @@ cargo check # don't create executable file
 cargo run
 ```
 
+- Run with rust nightly:
+
+```sh
+rustup run nightly cargo run
+```
+
 ## `rustc`
 
 - `rustc` is a Rust compiler. This is enough if the source code is small like `hello world`.
