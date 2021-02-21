@@ -79,6 +79,7 @@ Welcome to the memo wiki!
 ### Rust
 
 - [[Install-Rust]]
+- [Inline assembler](rust-assembler)
 - [[List-in-Rust]]
 - [[Sort-Algorithms]]
 
