@@ -206,8 +206,18 @@ sudo pacman -S papirus-icon-theme breeze
 
 ## Fonts
 
+- Japanese:
+
 ```sh
 sudo pacman -S otf-ipaexfont
 yay -S ttf-ms-fonts
 yay -S ttf-windows
+```
+
+- Chinese & Hangul:
+
+```sh
+sudo pacman -S adobe-source-han-sans-cn-fonts // Chinese
+sudo pacman -S adobe-source-han-sans-tw-fonts // Chinese
+sudo pacman -S adobe-source-han-sans-kr-fonts // hangul
 ```
