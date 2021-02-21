@@ -1,4 +1,4 @@
-## Use `syscall` crate
+## Use `system-call` crate
 
 - Add a dependency to `Cargo.toml`:
 
