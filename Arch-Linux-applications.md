@@ -217,7 +217,7 @@ yay -S ttf-windows
 - Chinese & Hangul:
 
 ```sh
-sudo pacman -S adobe-source-han-sans-cn-fonts // Chinese
-sudo pacman -S adobe-source-han-sans-tw-fonts // Chinese
-sudo pacman -S adobe-source-han-sans-kr-fonts // hangul
+sudo pacman -S adobe-source-han-sans-cn-fonts # Chinese
+sudo pacman -S adobe-source-han-sans-tw-fonts # Chinese
+sudo pacman -S adobe-source-han-sans-kr-fonts # hangul
 ```
