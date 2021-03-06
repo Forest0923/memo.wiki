@@ -1,7 +1,8 @@
 <!-- TOC -->
 
 - [System](#system)
-- [diff](#diff)
+- [Host](#host)
+- [Guest](#guest)
 - [Test](#test)
 
 <!-- /TOC -->
@@ -10,7 +11,42 @@
 
 - Linux kernel 5.8.x
 
-## diff
+## Host
+
+```diff
+diff --git a/arch/x86/kvm/x86.c b/arch/x86/kvm/x86.c
+index ba7e98a3a..9f41689b4 100644
+--- a/arch/x86/kvm/x86.c
++++ b/arch/x86/kvm/x86.c
+@@ -7696,6 +7696,30 @@ int kvm_emulate_hypercall(struct kvm_vcpu *vcpu)
+ 		kvm_sched_yield(vcpu->kvm, a0);
+ 		ret = 0;
+ 		break;
++	case KVM_HC_HELLO_HYPERCALL0:
++		trace_printk("Hello world!\n");
++		break;
++	case KVM_HC_HELLO_HYPERCALL1:
++		trace_printk("a0 = %d\n", a0);
++		break;
+ 	default:
+ 		ret = -KVM_ENOSYS;
+ 		break;
+diff --git a/include/uapi/linux/kvm_para.h b/include/uapi/linux/kvm_para.h
+index 8b8660984..bceb8d1be 100644
+--- a/include/uapi/linux/kvm_para.h
++++ b/include/uapi/linux/kvm_para.h
+@@ -29,6 +29,7 @@
+ #define KVM_HC_CLOCK_PAIRING		9
+ #define KVM_HC_SEND_IPI		10
+ #define KVM_HC_SCHED_YIELD		11
++#define KVM_HC_HELLO_HYPERCALL0	12
++#define KVM_HC_HELLO_HYPERCALL1	13
+ 
+ /*
+  * hypercalls use architecture specific
+```
+
+## Guest
 
 ```diff
 diff --git a/Makefile b/Makefile
