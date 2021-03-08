@@ -21,7 +21,7 @@
 - Set key name as `id_rsa_github`.
 
 ```sh
-ssh-keygen -t rsa -b 4096 -C tropicalrainforest23@gmail.com
+ssh-keygen -t rsa -b 4096
 ```
 
 ### Adding to ssh-agent
