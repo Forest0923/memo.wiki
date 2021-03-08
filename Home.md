@@ -74,6 +74,8 @@ Welcome to the memo wiki!
 - [[Github-ssh]]
 - [[Git-LFS]]
 
+> [サル先生の Git 入門 (https://backlog.com/ja/git-tutorial/)](https://backlog.com/ja/git-tutorial/)
+
 ## Programming
 
 ### Rust
