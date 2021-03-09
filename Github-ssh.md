@@ -1,12 +1,8 @@
-<!-- TOC -->
-
 - [Add new SSH key to github](#add-new-ssh-key-to-github)
   - [System](#system)
   - [Generating SSH key](#generating-ssh-key)
   - [Adding to ssh-agent](#adding-to-ssh-agent)
   - [Adding to GitHub account](#adding-to-github-account)
-
-<!-- /TOC -->
 
 ## Add new SSH key to github
 

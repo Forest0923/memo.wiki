@@ -19,7 +19,6 @@ Welcome to the memo wiki!
 - [emacs](#emacs)
 - [HariboteOS](#hariboteos)
 - [Security](#security)
-- [Future Works](#future-works)
 
 <!-- /TOC -->
 
@@ -127,10 +126,5 @@ Welcome to the memo wiki!
 
 ## Security
 
+- [[Public-key-cryptography]]
 - [[GPG-key]]
-
-## Future Works
-
-- Chisel
-- RISC-V
-- Rust
