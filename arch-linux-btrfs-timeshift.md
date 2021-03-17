@@ -281,6 +281,12 @@ systemctl enable gdm
 
 ### Basic Apps
 
+- Timeshift:
+
+```sh
+yay -S timeshift
+```
+
 - Audio:
 
 ```sh
