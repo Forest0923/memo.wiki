@@ -16,19 +16,20 @@ pacman -Syy
 pacman -S reflector
 reflector -c Japan --sort rate --save /etc/pacman.d/mirrorlist
 cfdisk /dev/sda
-mkfs.btrfs /dev/sda5
-mount /dev/sda5 /mnt
+mkfs.btrfs /dev/sda6
+mkfs.fat -F32 /dev/sda5
+mount /dev/sda6 /mnt
 btrfs su cr /mnt/@
 btrfs su cr /mnt/@home
 btrfs su cr /mnt/@snapshots
 btrfs su cr /mnt/@var_log
 umount /mnt
-mount -o noatime,compress=lzo,space_cache=v2,subvol=@ /dev/sda5 /mnt
+mount -o noatime,compress=lzo,space_cache=v2,subvol=@ /dev/sda6 /mnt
 mkdir -p /mnt/{boot,home,.snapshots,var/log}
-mount -o noatime,compress=lzo,space_cache=v2,subvol=@home /dev/sda5 /mnt/home
-mount -o noatime,compress=lzo,space_cache=v2,subvol=@snapshots /dev/sda5 /mnt/.snapshots
-mount -o noatime,compress=lzo,space_cache=v2,subvol=@var_log /dev/sda5 /mnt/var/log
-mount /dev/sda1 /mnt/boot
+mount -o noatime,compress=lzo,space_cache=v2,subvol=@home /dev/sda6 /mnt/home
+mount -o noatime,compress=lzo,space_cache=v2,subvol=@snapshots /dev/sda6 /mnt/.snapshots
+mount -o noatime,compress=lzo,space_cache=v2,subvol=@var_log /dev/sda6 /mnt/var/log
+mount /dev/sda5 /mnt/boot
 pacstrap /mnt base linux linux-firmware intel-ucode vim
 genfstab -U /mnt >> /mnt/etc/fstab
 arch-chroot /mnt
