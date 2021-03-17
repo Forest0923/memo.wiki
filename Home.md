@@ -46,6 +46,7 @@ Welcome to the memo wiki!
 - [[GPU-passthrough]]
 - [[Firmware-update]]
 - [[find-grep]]
+- [[Code-Reading-Tools]]
 
 ### Arch Linux
 
