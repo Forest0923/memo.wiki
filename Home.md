@@ -53,6 +53,7 @@ Welcome to the memo wiki!
 - [Install-with-btrfs (timeshift)](arch-linux-btrfs-timeshift)
 - [Install-with-btrfs (snapper)](arch-linux-btrfs-snapper)
 - [[Dual-Booting]]
+- [[Dual-Booting-with-Windows-Boot-Manager]]
 - [Applications](Arch-Linux-applications)
 - [[Power-management]]
 - [[BSPWM]]
