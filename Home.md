@@ -17,17 +17,16 @@ Welcome to the memo wiki!
 - [LaTeX](#latex)
 - [Web tools](#web-tools)
 - [emacs](#emacs)
-- [HariboteOS](#hariboteos)
 - [Security](#security)
 
 ## Linux
 
 ### Linux kernel development
 
-- [[Install-kernel]]
-- [[Remove-kernel]]
-- [[Implementing-systemcalls]]
-- [[Implementing-hypercalls]]
+- [Install-kernel](linux-install-kernel)
+- [Remove-kernel](linux-remove-kernel)
+- [Implementing-systemcalls](linux-impl-syscalls)
+- [Implementing-hypercalls](linux-impl-hypercalls)
 
 > [Linux insides (https://0xax.gitbooks.io/linux-insides/content/)](https://0xax.gitbooks.io/linux-insides/content/)
 >
@@ -37,17 +36,17 @@ Welcome to the memo wiki!
 
 ### Other tips
 
-- [[File-compression-and-decompression]]
-- [[File-encoding]]
-- [[ffmpeg]]
-- [[platformio]]
-- [[L2TP-IPsec]]
-- [[日本語入力]]
-- [[vconsole-keymaps]]
-- [[GPU-passthrough]]
-- [[Firmware-update]]
-- [[find-grep]]
-- [[Code-Reading-Tools]]
+- [File-compression-and-decompression](linux-file-compression)
+- [File-encoding](linux-file-encoding)
+- [ffmpeg](linux-ffmpeg)
+- [platformio](linux-platformio)
+- [L2TP-IPsec](linux-l2tp-ipsec)
+- [日本語入力](linux-japanese-input)
+- [vconsole-keymaps](linux-vconsole-keymaps)
+- [GPU-passthrough](linux-gpu-passthrough)
+- [Firmware-update](linux-firmware-update)
+- [find-grep](linux-find-grep)
+- [Code-Reading-Tools](linux-code-reading-tools)
 
 ## Distro specific installation and configuration
 
@@ -58,7 +57,7 @@ Welcome to the memo wiki!
 - [Applications](arch-apps)
 - [Power-management](arch-power-management)
 - [Dual-Booting](arch-dual-booting)
-- [[Dual-Booting-with-Windows-Boot-Manager]]
+- [Dual-Booting](arch-dual-booting-btrfs)
 - [BSPWM](arch-bspwm)
 - [Arch-Build-System](arch-build-system)
 
@@ -66,6 +65,7 @@ Welcome to the memo wiki!
 
 - [Initial-settings-ubuntu](ubuntu-init)
 - [Applications](ubuntu-apps)
+- [[HariboteOS-with-ubuntu]](ubuntu-hariboteos)
 
 ### Android
 
@@ -117,18 +117,14 @@ Welcome to the memo wiki!
 
 ## Web tools
 
-- [[MathJax]]
-- [[Source-code]]
+- [MathJax](web-mathjax)
+- [Syntax highlighting](web-syntax-highlighting)
 
 ## emacs
 
-- [[nw-mode]]
-
-## HariboteOS
-
-- [[HariboteOS-with-ubuntu]]
+- [Non-window mode](emacs-nw-mode)
 
 ## Security
 
-- [[Public-key-cryptography]]
-- [[GPG-key]]
+- [Public-key-cryptography](security-pki)
+- [GPG-key](security-gpg)
