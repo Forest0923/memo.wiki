@@ -2,8 +2,9 @@ Welcome to the memo wiki!
 <!-- TOC -->
 
 - [Linux](#linux)
-  - [Development](#development)
-  - [Tips](#tips)
+  - [Linux kernel development](#linux-kernel-development)
+  - [Other tips](#other-tips)
+- [Distro specific installation and configuration](#distro-specific-installation-and-configuration)
   - [Arch Linux](#arch-linux)
   - [Ubuntu](#ubuntu)
   - [Android](#android)
@@ -24,7 +25,7 @@ Welcome to the memo wiki!
 
 ## Linux
 
-### Development
+### Linux kernel development
 
 - [[Install-kernel]]
 - [[Remove-kernel]]
@@ -37,7 +38,7 @@ Welcome to the memo wiki!
 >
 > [SYSTEMD のユニットファイルの作成および変更](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/system_administrators_guide/sect-managing_services_with_systemd-unit_files)
 
-### Tips
+### Other tips
 
 - [[File-compression-and-decompression]]
 - [[File-encoding]]
@@ -49,29 +50,31 @@ Welcome to the memo wiki!
 - [[GPU-passthrough]]
 - [[Firmware-update]]
 
+## Distro specific installation and configuration
+
 ### Arch Linux
 
-- [Install](Arch-Linux-Install)
-- [Applications](Arch-Linux-applications)
-- [[Power-management]]
-- [[Dual-Booting]]
-- [[BSPWM]]
-- [[Arch-Build-System]]
+- [Install](arch-install)
+- [Applications](arch-apps)
+- [Power-management](arch-power-management)
+- [Dual-Booting](arch-dual-booting)
+- [BSPWM](arch-bspwm)
+- [Arch-Build-System](arch-build-system)
 
 ### Ubuntu
 
-- [Initial-settings-ubuntu](Initial-settings-ubuntu)
-- [Applications](Ubuntu-applications)
-- [[Recovery-mode]]
+- [Initial-settings-ubuntu](ubuntu-init)
+- [Applications](ubuntu-apps)
 
 ### Android
 
-- [[Decompile-APK]]
+- [Android x86](android-x86)
+- [Decompile APK](android-reverse-engineering)
 
 ## Git
 
-- [[Github-ssh]]
-- [[Git-LFS]]
+- [Github-ssh](git-github-ssh)
+- [Git Large File Storage](git-lfs)
 
 > [サル先生の Git 入門 (https://backlog.com/ja/git-tutorial/)](https://backlog.com/ja/git-tutorial/)
 
@@ -79,37 +82,37 @@ Welcome to the memo wiki!
 
 ### Rust
 
-- [[Install-Rust]]
-- [Inline-assembler](rust-assembler)
-- [Run-system-call](rust-system-call)
-- [[List-in-Rust]]
-- [[Sort-Algorithms]]
+- [Install-Rust](rust-install)
+- [Inline assembler](rust-assembler)
+- [System call](rust-system-call)
+- [List](rust-list)
+- [Sort Algorithms](rust-sort)
 
 > [Rust playground (https://play.rust-lang.org/)](https://play.rust-lang.org/)
 
 ### Shell Script
 
-- [[Shell-Script]]
+- [Cheat sheet](sh-cheat-sheet)
 
 ### Haskell
 
-- [[Install-Haskell]]
+- [Install-Haskell](haskell-install)
 
 ### Prolog
 
-- [[Install-Prolog]]
+- [Install-Prolog](prolog-install)
 
 ### Curry
 
-- [[Install-Curry]]
+- [Install-Curry](curry-install)
 
 ## LaTeX
 
-- [[Texlive]]
-- [[Cheatsheet]]
-- [[Cheatsheet2]]
-- [[Add-style]]
-- [[minted]]
+- [Install TeX Live](latex-install-texlive)
+- [Cheat sheet](latex-cheat-sheet)
+- [Cheat sheet2](latex-cheet-sheet2)
+- [Original style file](latex-original-sty)
+- [Syntax highlighting with minted](latex-minted)
 
 ## Web tools
 
