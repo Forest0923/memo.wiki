@@ -1,5 +1,4 @@
 Welcome to the memo wiki!
-<!-- TOC -->
 
 - [Linux](#linux)
   - [Linux kernel development](#linux-kernel-development)
@@ -20,8 +19,6 @@ Welcome to the memo wiki!
 - [emacs](#emacs)
 - [HariboteOS](#hariboteos)
 - [Security](#security)
-
-<!-- /TOC -->
 
 ## Linux
 
@@ -49,15 +46,19 @@ Welcome to the memo wiki!
 - [[vconsole-keymaps]]
 - [[GPU-passthrough]]
 - [[Firmware-update]]
+- [[find-grep]]
+- [[Code-Reading-Tools]]
 
 ## Distro specific installation and configuration
 
 ### Arch Linux
 
-- [Install](arch-install)
+- [Install-with-btrfs (timeshift)](arch-linux-btrfs-timeshift)
+- [Install-with-btrfs (snapper)](arch-linux-btrfs-snapper)
 - [Applications](arch-apps)
 - [Power-management](arch-power-management)
 - [Dual-Booting](arch-dual-booting)
+- [[Dual-Booting-with-Windows-Boot-Manager]]
 - [BSPWM](arch-bspwm)
 - [Arch-Build-System](arch-build-system)
 

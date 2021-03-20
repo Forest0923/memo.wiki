@@ -131,3 +131,7 @@ sudo mkinitcpio -g /boot/linux-custom.img
 > <https://github.com/vanities/GPU-Passthrough-Arch-Linux-to-Windows10>
 >
 > <https://github.com/bryansteiner/gpu-passthrough-tutorial>
+>
+> <https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/virtualization_getting_started_guide/sec-virtualization_getting_started-products-virtualized-hardware-devices>
+>
+> <https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/virtualization_deployment_and_administration_guide/sect-pci_devices-pci_passthrough>
