@@ -1,3 +1,8 @@
+- [System](#system)
+- [Install](#install)
+- [Usage](#usage)
+- [Tips](#tips)
+
 ## System
 
 - OS: Ubuntu 18.04 (64bit), Arch

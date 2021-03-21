@@ -1,9 +1,5 @@
-<!-- TOC -->
-
 - [Use Gist](#use-gist)
 - [Use `prism.js`](#use-prismjs)
-
-<!-- /TOC -->
 
 ## Use Gist
 

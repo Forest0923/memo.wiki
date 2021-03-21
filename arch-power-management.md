@@ -1,10 +1,6 @@
-<!-- TOC -->
-
 - [Install](#install)
 - [Setting](#setting)
 - [Start](#start)
-
-<!-- /TOC -->
 
 ## Install
 

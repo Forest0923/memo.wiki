@@ -1,12 +1,8 @@
-<!-- TOC -->
-
 - [Binary editor](#binary-editor)
 - [Assembler](#assembler)
 - [C compiler](#c-compiler)
 - [Make OS image](#make-os-image)
 - [Emulator](#emulator)
-
-<!-- /TOC -->
 
 ## Binary editor
 

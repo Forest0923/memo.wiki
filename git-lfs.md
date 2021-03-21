@@ -1,11 +1,7 @@
-<!-- TOC -->
-
 - [About](#about)
 - [System](#system)
 - [Install & Setup](#install--setup)
 - [Use case](#use-case)
-
-<!-- /TOC -->
 
 ## About
 

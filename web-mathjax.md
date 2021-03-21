@@ -1,9 +1,5 @@
-<!-- TOC -->
-
 - [About](#about)
 - [Usage](#usage)
-
-<!-- /TOC -->
 
 ## About
 

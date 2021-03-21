@@ -1,5 +1,3 @@
-<!-- TOC -->
-
 - [Applications](#applications)
   - [vim](#vim)
   - [emacs](#emacs)
@@ -11,8 +9,6 @@
   - [LibreOffice](#libreoffice)
   - [Google Chrome](#google-chrome)
   - [Firewall](#firewall)
-
-<!-- /TOC -->
 
 ## Applications
 

@@ -1,9 +1,5 @@
-<!-- TOC -->
-
 - [System](#system)
 - [Install commands](#install-commands)
-
-<!-- /TOC -->
 
 ## System
 

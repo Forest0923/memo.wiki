@@ -1,5 +1,3 @@
-<!-- TOC -->
-
 - [Operator](#operator)
   - [Sum symbol](#sum-symbol)
   - [Integral symbol](#integral-symbol)
@@ -12,20 +10,18 @@
   - [Less than](#less-than)
   - [Greater equal](#greater-equal)
   - [Less equal](#less-equal)
-  - [×](#×)
-  - [÷](#÷)
-  - [±](#±)
-  - [∈](#∈)
+  - [×](#)
+  - [÷](#-1)
+  - [±](#-2)
+  - [∈](#-3)
   - [Subset](#subset)
-  - [∩](#∩)
-  - [∪](#∪)
+  - [∩](#-4)
+  - [∪](#-5)
   - [Empty set](#empty-set)
   - [Infinity](#infinity)
   - [Vector](#vector)
   - [Bold](#bold)
   - [Partial, Del](#partial-del)
-
-<!-- /TOC -->
 
 ## Operator
 

@@ -52,12 +52,13 @@ Welcome to the memo wiki!
 
 ### Arch Linux
 
-- [Install-with-btrfs (timeshift)](arch-linux-btrfs-timeshift)
-- [Install-with-btrfs (snapper)](arch-linux-btrfs-snapper)
+- [Install-with-btrfs (timeshift)](arch-btrfs-timeshift)
+- [Install-with-btrfs (snapper)](arch-btrfs-snapper)
 - [Applications](arch-apps)
 - [Power-management](arch-power-management)
-- [Dual-Booting](arch-dual-booting)
-- [Dual-Booting](arch-dual-booting-btrfs)
+- [Dual-Booting Win10 + Arch (multi-disk)](arch-dual-booting-multi-disk)
+- [Dual-Booting Win10 + Arch (mono-disk)](arch-dual-booting-mono-disk)
+- [Desktop environment](arch-desktop)
 - [BSPWM](arch-bspwm)
 - [Arch-Build-System](arch-build-system)
 

@@ -1,5 +1,3 @@
-<!-- TOC -->
-
 - [Expression](#expression)
   - [Expression Numbers](#expression-numbers)
   - [Align Equivalents](#align-equivalents)
@@ -9,8 +7,6 @@
 - [Figures](#figures)
 - [Table](#table)
 - [Footnote](#footnote)
-
-<!-- /TOC -->
 
 ## Expression
 

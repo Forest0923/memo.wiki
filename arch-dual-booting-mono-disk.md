@@ -2,9 +2,9 @@
 
 - Install Windows 10
 - Disk layout:
-![disk-layout-before]()
+![disk-layout-before](https://github.com/Forest0923/memo/blob/master/images/dual-boot-disk-before.png)
 - Create partition for linux:
-![disk-layout-after]()
+![disk-layout-after](https://github.com/Forest0923/memo/blob/master/images/dual-boot-disk-after.png)
 - Boot with iso
 
 ## Commands

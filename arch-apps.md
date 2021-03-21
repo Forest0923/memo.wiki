@@ -1,5 +1,3 @@
-<!-- TOC -->
-
 - [Package manager](#package-manager)
 - [Shell](#shell)
 - [Terminal](#terminal)
@@ -15,8 +13,6 @@
 - [rclone-browser](#rclone-browser)
 - [Display theme, icon theme](#display-theme-icon-theme)
 - [Fonts](#fonts)
-
-<!-- /TOC -->
 
 ## Package manager
 

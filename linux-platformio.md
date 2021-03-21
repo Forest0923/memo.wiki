@@ -1,10 +1,6 @@
-<!-- TOC -->
-
 - [Installation](#installation)
 - [Basic usage](#basic-usage)
 - [Directory structure](#directory-structure)
-
-<!-- /TOC -->
 
 ## Installation
 

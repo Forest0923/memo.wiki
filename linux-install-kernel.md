@@ -1,12 +1,8 @@
-<!-- TOC -->
-
 - [System](#system)
 - [Compile](#compile)
 - [Install](#install)
 - [Boot](#boot)
 - [Change kernel version](#change-kernel-version)
-
-<!-- /TOC -->
 
 ## System
 

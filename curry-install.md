@@ -1,11 +1,7 @@
-<!-- TOC -->
-
 - [About PAKCS](#about-pakcs)
 - [Install on Ubuntu](#install-on-ubuntu)
 - [Install on Arch](#install-on-arch)
 - [Basic Usage](#basic-usage)
-
-<!-- /TOC -->
 
 ## About PAKCS
 

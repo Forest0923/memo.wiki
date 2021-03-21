@@ -1,9 +1,5 @@
-<!-- TOC -->
-
 - [Installation](#installation)
 - [Usage](#usage)
-
-<!-- /TOC -->
 
 ## Installation
 

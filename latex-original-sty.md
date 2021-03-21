@@ -1,12 +1,8 @@
-<!-- TOC -->
-
 - [Create style file (~.sty)](#create-style-file-sty)
   - [Create new command](#create-new-command)
   - [Create new environment](#create-new-environment)
 - [Add style files](#add-style-files)
 - [Tip: Where to put the files](#tip-where-to-put-the-files)
-
-<!-- /TOC -->
 
 ## Create style file (~.sty)
 

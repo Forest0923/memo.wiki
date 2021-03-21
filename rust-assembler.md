@@ -1,3 +1,8 @@
+- [Inline assembler in rust](#inline-assembler-in-rust)
+  - [`llvm_asm!()`](#llvm_asm)
+  - [`asm!()`](#asm)
+  - [Output assembly code](#output-assembly-code)
+
 ## Inline assembler in rust
 
 ### `llvm_asm!()`

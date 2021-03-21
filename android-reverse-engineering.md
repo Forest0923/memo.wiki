@@ -1,10 +1,6 @@
-<!-- TOC -->
-
 - [System](#system)
 - [Tools](#tools)
 - [Commands](#commands)
-
-<!-- /TOC -->
 
 <!---
 /data/app/*

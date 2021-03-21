@@ -1,11 +1,7 @@
-<!-- TOC -->
-
 - [System](#system)
 - [Host](#host)
 - [Guest](#guest)
 - [Test](#test)
-
-<!-- /TOC -->
 
 ## System
 

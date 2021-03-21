@@ -1,5 +1,3 @@
-<!-- TOC -->
-
 - [System](#system)
 - [Goal](#goal)
 - [Commands](#commands)
@@ -20,8 +18,6 @@
   - [Graphic driver](#graphic-driver)
   - [Font](#font)
   - [Desktop environment](#desktop-environment)
-
-<!-- /TOC -->
 
 ## System
 

@@ -1,5 +1,3 @@
-<!-- TOC -->
-
 - [Systems](#systems)
 - [Settings for Ubuntu 18.04 on VirtualBox](#settings-for-ubuntu-1804-on-virtualbox)
 - [Initial settings](#initial-settings)
@@ -11,8 +9,6 @@
   - [Change resolution](#change-resolution)
   - [Mute sounds at terminal](#mute-sounds-at-terminal)
   - [Customize dock](#customize-dock)
-
-<!-- /TOC -->
 
 ## Systems
 

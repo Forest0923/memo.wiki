@@ -1,10 +1,6 @@
-<!-- TOC -->
-
 - [About](#about)
 - [Installation](#installation)
 - [Usage](#usage)
-
-<!-- /TOC -->
 
 ## About
 

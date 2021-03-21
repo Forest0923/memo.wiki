@@ -1,10 +1,6 @@
-<!-- TOC -->
-
 - [System](#system)
 - [diff](#diff)
 - [Test](#test)
-
-<!-- /TOC -->
 
 ## System
 

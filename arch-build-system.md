@@ -1,9 +1,5 @@
-<!-- TOC -->
-
 - [Install](#install)
 - [Usage (kernel build)](#usage-kernel-build)
-
-<!-- /TOC -->
 
 ## Install
 

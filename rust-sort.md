@@ -1,3 +1,7 @@
+- [About](#about)
+- [Dependency](#dependency)
+- [Code](#code)
+
 ## About
 
 - Implement basic sort algorithms in rust.

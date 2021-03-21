@@ -1,10 +1,6 @@
-<!-- TOC -->
-
 - [Array](#array)
 - [if](#if)
 - [for](#for)
-
-<!-- /TOC -->
 
 ## Array
 

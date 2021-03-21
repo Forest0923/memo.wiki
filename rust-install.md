@@ -1,12 +1,8 @@
-<!-- TOC -->
-
 - [Installation](#installation)
 - [`rustup`](#rustup)
 - [`cargo`](#cargo)
 - [`rustc`](#rustc)
 - [`rustfmt`](#rustfmt)
-
-<!-- /TOC -->
 
 ## Installation
 

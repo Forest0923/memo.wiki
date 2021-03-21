@@ -1,13 +1,9 @@
 GPG (GNU Privacy Key)
 
-<!-- TOC -->
-
 - [List keys](#list-keys)
 - [Add GPG key](#add-gpg-key)
 - [Remove GPG key](#remove-gpg-key)
 - [Key servers](#key-servers)
-
-<!-- /TOC -->
 
 ## List keys
 
