@@ -47,6 +47,7 @@ Welcome to the memo wiki!
 - [Firmware-update](linux-firmware-update)
 - [find-grep](linux-find-grep)
 - [Code-Reading-Tools](linux-code-reading-tools)
+- [Gnome config](linux-gnome-config)
 
 ## Distro specific installation and configuration
 
