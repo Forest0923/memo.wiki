@@ -291,8 +291,8 @@ reboot
 
 ### Install desktop environment
 
-- [Stack](arch-desktop)
-- [Tile](arch-bspwm)
+- [Stacking window manager](arch-desktop)
+- [Tiling window manager](arch-bspwm)
 
 ### Install timeshift
 

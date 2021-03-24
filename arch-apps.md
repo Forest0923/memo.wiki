@@ -1,6 +1,7 @@
 - [Package manager](#package-manager)
 - [Shell](#shell)
 - [Terminal](#terminal)
+- [Terminal multiplexer](#terminal-multiplexer)
 - [Editor](#editor)
 - [Backup](#backup)
 - [Browser](#browser)
@@ -11,8 +12,8 @@
 - [Messaging apps](#messaging-apps)
 - [Office](#office)
 - [rclone-browser](#rclone-browser)
-- [Display theme, icon theme](#display-theme-icon-theme)
-- [Fonts](#fonts)
+- [Gnome shell](#gnome-shell)
+- [Preferences](#preferences)
 
 ## Package manager
 
@@ -61,16 +62,12 @@ sudo pacman -S xfce4-terminal
 yay -S gnome-terminal-transparency
 ```
 
+## Terminal multiplexer
+
 - tmux
 
 ```sh
 sudo pacman -S tmux
-```
-
-- Power line
-
-```sh
-sudo pacman -S powerline powerline-fonts
 ```
 
 ## Editor
@@ -79,6 +76,18 @@ sudo pacman -S powerline powerline-fonts
 
 ```sh
 yay -S visual-studio-code-bin
+```
+
+- vim
+
+```sh
+sudo pacman -S gvim
+```
+
+- emacs
+
+```sh
+sudo pacman -S emacs-nox
 ```
 
 ## Backup
@@ -91,10 +100,10 @@ yay -S timeshift
 
 ## Browser
 
-- Brave browser (nightly)
+- Brave browser
 
 ```sh
-yay -S brave-nightly-bin
+yay -S brave-bin
 ```
 
 ## Virtual Machine Monitor
@@ -162,11 +171,19 @@ sudo systemctl enable clamav-daemon.service
 
 ## Firewall
 
+- gufw
+
 ```sh
 sudo pacman -S gufw
 sudo systemctl start ufw
 sudo systemctl enable ufw
 sudo ufw enable
+```
+
+- firewalld
+
+```sh
+sudo pacman -S firewalld
 ```
 
 ## Messaging apps
@@ -183,6 +200,12 @@ yay -S discord
 yay -S slack-desktop
 ```
 
+- Quill
+
+```sh
+sudo pacman -S quill-chat
+```
+
 ## Office
 
 - LibreOffice
@@ -193,27 +216,58 @@ sudo pacman -S libreoffice
 
 ## rclone-browser
 
-## Display theme, icon theme
+- rclone brawser
+
+```sh
+sudo pacman -S rclone
+```
+## Gnome shell
+
+- CPU power manager
+
+```sh
+sudo pacman -S gnome-shell-extension-cpupower-git
+```
+
+- CPU temperature
+
+```sh
+sudo pacman -S gnome-shell-extension-freon-git
+```
+
+## Preferences
+
+- Gnome shell theme
 
 ```sh
 yay -S matcha-gtk-theme
+```
+
+- Icon theme
+
+```sh
 sudo pacman -S papirus-icon-theme breeze
 ```
 
-## Fonts
-
-- Japanese:
+- Power line
 
 ```sh
-sudo pacman -S otf-ipaexfont
-yay -S ttf-ms-fonts
-yay -S ttf-windows
+sudo pacman -S powerline powerline-fonts
 ```
 
-- Chinese & Hangul:
+- Fonts
+  - Japanese:
 
-```sh
-sudo pacman -S adobe-source-han-sans-cn-fonts # Chinese
-sudo pacman -S adobe-source-han-sans-tw-fonts # Chinese
-sudo pacman -S adobe-source-han-sans-kr-fonts # hangul
-```
+  ```sh
+  sudo pacman -S otf-ipaexfont
+  yay -S ttf-ms-fonts
+  yay -S ttf-windows
+  ```
+
+  - Chinese & Hangul:
+
+  ```sh
+  sudo pacman -S adobe-source-han-sans-cn-fonts # Chinese
+  sudo pacman -S adobe-source-han-sans-tw-fonts # Chinese
+  sudo pacman -S adobe-source-han-sans-kr-fonts # hangul
+  ```
