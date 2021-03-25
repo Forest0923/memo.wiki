@@ -71,9 +71,9 @@ Welcome to the memo wiki!
 
 ### Ubuntu
 
-- [Initial-settings-ubuntu](ubuntu-init)
+- [Initial settings](ubuntu-init)
 - [Applications](ubuntu-apps)
-- [[HariboteOS-with-ubuntu]](ubuntu-hariboteos)
+- [HariboteOS with ubuntu](ubuntu-hariboteos)
 
 ### Android
 
