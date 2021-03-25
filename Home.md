@@ -48,6 +48,7 @@ Welcome to the memo wiki!
 - [find-grep](linux-find-grep)
 - [Code-Reading-Tools](linux-code-reading-tools)
 - [Gnome config](linux-gnome-config)
+- [Creating bootable USB](linux-bootable-usb)
 
 ## KVM
 
