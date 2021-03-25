@@ -56,7 +56,7 @@ Welcome to the memo wiki!
 - [Install](kvm-install)
 - [GPU-passthrough](kvm-gpu-passthrough)
 - [Single root I/O virtualization](kvm-sr-iov)
-- [Change number of vcpu](kvm-set-vcpus)
+- [Change number of vcpus](kvm-set-vcpus)
 
 ## Distro specific installation and configuration
 
