@@ -49,6 +49,7 @@ Welcome to the memo wiki!
 - [Code-Reading-Tools](linux-code-reading-tools)
 - [Gnome config](linux-gnome-config)
 - [Creating bootable USB](linux-bootable-usb)
+- [Compress initramfs file](linux-compress-initramfs)
 
 ## KVM
 
