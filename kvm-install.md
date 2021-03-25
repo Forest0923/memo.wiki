@@ -4,8 +4,16 @@
 - Install:
 
 ```sh
+# Arch
 sudo pacman -S virt-manager qemu qemu-arch-extra ovmf vde2 \
                ebtables dnsmasq bridge-utils openbsd-netcat
+# Ubuntu server
+sudo apt install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils virtinst
+```
+
+- Systemd:
+
+```sh
 sudo systemctl enable libvirtd.service
 sudo systemctl start libvirtd.service
 ```
