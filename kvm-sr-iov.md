@@ -284,7 +284,7 @@ Upload: 98.05 Mbit/s
 
 ![vm2-speedtest](https://github.com/Forest0923/memo/blob/master/images/vm2-speedtest.png)
 
-## Reference
+## References
 
 <https://downloadmirror.intel.com/13663/eng/readme_5.5.2.txt>
 
