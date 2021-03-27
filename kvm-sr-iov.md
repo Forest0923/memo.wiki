@@ -78,6 +78,8 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 > Error
 
+always assign all PCI bus numbers
+
 ```text
 mori@arch-server ~ % sudo dmesg | grep igb
 [    2.070715] igb: Intel(R) Gigabit Ethernet Network Driver
