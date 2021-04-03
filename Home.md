@@ -15,6 +15,7 @@ Welcome to the memo wiki!
   - [Haskell](#haskell)
   - [Prolog](#prolog)
   - [Curry](#curry)
+  - [OCaml](#ocaml)
 - [LaTeX](#latex)
 - [Web tools](#web-tools)
 - [emacs](#emacs)
@@ -87,6 +88,7 @@ Welcome to the memo wiki!
 
 - [Github-ssh](git-github-ssh)
 - [Git Large File Storage](git-lfs)
+- [Cheat-sheet](git-cheat-sheet)
 
 > [サル先生の Git 入門 (https://backlog.com/ja/git-tutorial/)](https://backlog.com/ja/git-tutorial/)
 
@@ -117,6 +119,10 @@ Welcome to the memo wiki!
 ### Curry
 
 - [Install-Curry](curry-install)
+
+### OCaml
+
+> [OCamlチュートリアル](https://ocaml.org/learn/tutorials/index.ja.html)
 
 ## LaTeX
 

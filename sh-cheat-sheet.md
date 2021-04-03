@@ -1,6 +1,8 @@
 - [Array](#array)
 - [if](#if)
 - [for](#for)
+- [Input](#input)
+- [Function](#function)
 
 ## Array
 
@@ -42,14 +44,14 @@ else
 	echo otherwise
 fi
 
-#
+# AND
 if [ $val0 = 0 ] && [ $val1 != 1 ]; then
 	echo true
 else
 	echo false
 fi
 
-#
+# OR
 if [ $val0 = 1 ] || [ $val1 = 1 ]; then
 	echo true
 else
@@ -60,7 +62,7 @@ fi
 file=foo.txt
 dir=bar
 
-#
+# Existing of file or dir
 if [ -f ${file} ] && [ -d ${dir} ]; then
 	echo true
 else
@@ -113,4 +115,35 @@ done
 0
 1
 2
+```
+
+## Input
+
+- Test code:
+
+```sh
+echo -n "input  > "
+read VAR
+echo "output > $VAR"
+```
+
+- Output:
+
+```text
+input  > hello
+output > hello
+```
+
+## Function
+
+- Definition:
+
+```sh
+func() {
+	echo hello
+}
+
+func_arg() {
+	echo "arg1 = $1, arg2 = $2"
+}
 ```
