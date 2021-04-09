@@ -72,6 +72,7 @@ Welcome to the memo wiki!
 - [Desktop environment](arch-desktop)
 - [BSPWM](arch-bspwm)
 - [Arch-Build-System](arch-build-system)
+- [Spotify](arch-spotify)
 
 ### Ubuntu
 
