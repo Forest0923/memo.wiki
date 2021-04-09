@@ -1,3 +1,12 @@
+## High DPI monitor
+
+- Edit `/usr/share/applications/spotify.desktop`
+
+```diff
+-Exec=spotify %U
++Exec=spotify --force-device-scale-factor=1.5 %U
+```
+
 ## Download error
 
 ```text
