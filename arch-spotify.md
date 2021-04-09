@@ -1,4 +1,4 @@
-## High DPI monitor
+## HiDPI
 
 - Edit `/usr/share/applications/spotify.desktop`
 
