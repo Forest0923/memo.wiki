@@ -3,7 +3,7 @@
 
 ## System
 
-- OS: Arch
+- OS: Arch, Ubuntu
 
 ## Install commands
 
@@ -11,6 +11,7 @@
 
 ```sh
 sudo pacman -S texlive-most texlive-langjapanese
+sudo apt install texlive-full
 ```
 
 - Downloads jlisting.sty from <https://osdn.net/projects/mytexpert/downloads/26068/jlisting.sty.bz2/> and decompress:
