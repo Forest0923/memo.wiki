@@ -131,6 +131,8 @@ int main(){
 \end{table}
 ```
 
+[Table generator](https://www.tablesgenerator.com/)
+
 ## Footnote
 
 ```tex
