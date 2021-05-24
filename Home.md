@@ -129,7 +129,7 @@ Welcome to the memo wiki!
 
 - [Install TeX Live](latex-install-texlive)
 - [Cheat sheet](latex-cheat-sheet)
-- [Cheat sheet2](latex-cheet-sheet2)
+- [Cheat sheet2](latex-cheat-sheet2)
 - [Original style file](latex-original-sty)
 - [Syntax highlighting with minted](latex-minted)
 
