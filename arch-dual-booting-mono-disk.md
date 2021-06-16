@@ -78,3 +78,9 @@ exit
 umount -a
 reboot
 ```
+
+## Trouble shooting
+
+- Boot entry of windows disappears from grub boot loader
+  - Add `GRUB_DISABLE_OS_PROBER=false` to `/etc/default/grub` and recreate grub.cfg
+  - The problem is deactivated os-prober. os-prober automatically finds operating systems and adds their boot entry, but sometimes it is deactivated. The option reactivate os-prober.
