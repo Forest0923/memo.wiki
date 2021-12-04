@@ -1,4 +1,8 @@
-Welcome to the memo wiki!
+This wiki no longer be updated.
+
+See -> <https://forest0923.github.io/memo/>
+
+<!--
 
 - [Linux](#linux)
   - [Linux kernel development](#linux-kernel-development)
@@ -146,3 +150,5 @@ Welcome to the memo wiki!
 
 - [Public-key-cryptography](security-pki)
 - [GPG-key](security-gpg)
+
+-->
